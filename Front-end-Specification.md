@@ -60,9 +60,11 @@ When user input password and confirm password, if they not match, show password 
 ***
 
 # Edit Profile
-## Feature Name: Edit Profile
-## Summary: When user created account, they can edit their profile
-## Items description:
+## Feature Name
+Edit Profile
+## Summary
+When user created account, they can edit their profile
+## Items description
 * Item-1: Edit Profile button
 * Item-2: Avatar User Picture
 * Item-3: Username field
@@ -70,7 +72,7 @@ When user input password and confirm password, if they not match, show password 
 * Item-5: Email field
 * Item-6: Save changes button
 * Item-7: Cancel button
-## Operations:
+## Operations
 * When on the Edit Profile page, users have the ability to alter their avatar by clicking on Item-2. 
 * Other details such as Username (Item-3), Full Name (Item-4), and Email (Item-5) can also be modified by entering new values in the corresponding fields.
 * If Item-6 is clicked:
@@ -82,8 +84,10 @@ When user input password and confirm password, if they not match, show password 
 ***
 
 # Change User Password
-## Feature Name: Change user password
-## Summary: When users created an account, they can change their password and PIN for reset the password.
+## Feature Name: 
+Change user password
+## Summary: 
+When users created an account, they can change their password and PIN for reset the password.
 ## Items description:
 * Item-1: Change password button
 * Item-2: PIN field
