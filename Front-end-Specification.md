@@ -260,6 +260,7 @@ User wants to view their library which have quizzes
 
 # Info quizzes
 ## Term: 
+User logged in
 ## Info quizzes screen
 ![Info quizzes screen]()
 ## Summary: 
@@ -289,11 +290,11 @@ When user create a quiz, they can get quiz info or edit it.
 
 # Create question
 ## Term: 
-
+User logged in
 ## Create question screen
 ![Create question screen]()
 ## Summary: 
-
+User wants to create new questions for Quizzes
 ## Items description:
 * Item-1: Change type question button 
 * Item-2: Change infor quizzes button
@@ -353,11 +354,11 @@ After user host game, system show screen of waiting game, which include other pl
 
 # Playing game (user)
 ## Term: 
-
+User logged in
 ##  Playing game (user) screen
 ![ Playing game (user) screen]()
 ## Summary: 
-
+User joined game of another and play game
 ## Items description:
 * Item-1: Process quiz (number of question alreadly done, number of question remaining)
 * Item-2: Timespan countdown
@@ -375,11 +376,11 @@ After user host game, system show screen of waiting game, which include other pl
 
 # Playing game (host)
 ## Term: 
-
+User logged in
 ## Playing game (host) screen
 ![Playing game (host) screen]()
 ## Summary: 
-
+User host game and manage the game
 ## Items description:
 * Item-1: Process quiz (number of question alreadly done, number of question remaining)
 * Item-2: Timespan countdown
