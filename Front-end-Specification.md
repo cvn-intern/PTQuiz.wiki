@@ -2,7 +2,7 @@
 ## Term
 User not logged in
 ## Login screen
-
+![Login screen](https://lh6.googleusercontent.com/iXQYWwMdbaOXi2ULkyooUozx6nq5SaLFzjbgE6ZKWMWxGHjaCgogR04p6NMk_MvQtt8Wj4IS7WJp2uYVF-aHzjW4IeMY1F5faG1LlwCou1lRM6ostV8fa0kBhivCl2z4SAWIQ9JGkwuq5E7-XBiOKdw)
 ## Summary
 User want to use functions in PTQuiz
 ## Item description
@@ -32,8 +32,8 @@ When user input wrong email or password, show wrong email or password message
 # Sign Up
 ## Term
 User doesn’t have account
-## Login screen
-
+## Sign up screen
+![Sign up screen](https://lh5.googleusercontent.com/cHbogSfW0DJe1Ng283C57EXDIggzZcIn25qQcdjMcSPQhrO9SBogVWUVi75Mw9qufDn5Ba2DrZoSbZo5mL8QbGHIkR0ct15UBtn_kkCscMDamPgG6ujQSOYzT4FxoK2zui0FBcOl-nE9FL_yBE47i_Q)
 ## Summary
 User want to have account and  use functions in PTQuizz
 ## Item description
@@ -62,6 +62,8 @@ When user input password and confirm password, if they not match, show password 
 # Edit Profile
 ## Feature Name
 Edit Profile
+## Edit Profile screen
+![Edit profile screen](https://lh5.googleusercontent.com/N1Ci5eCPpTAva_HCRcTHGU3JB8NKLtLopN-8ou6P_1IcPMY4FpfRdULZJvCac-X_7TFYtyszzRvSLA4QHEVbrmiaZP0o6IiBXq0P24rl_V-vZpQ5HFLmF0zbwl-TsUGc3bdmkLOuU8wIyL-Pk835HwE)
 ## Summary
 When user created account, they can edit their profile
 ## Items description
@@ -86,6 +88,8 @@ When user created account, they can edit their profile
 # Change User Password
 ## Feature Name: 
 Change user password
+## Change User Password screen
+![Change user password screen](https://lh4.googleusercontent.com/24gNnq3M8dHn6fBdqBMUylqUfi_tT9QjlWY1crespWeRgY6xdCN_FRJtahYO9obYgcCeNQlEcDA28wZW2WRD4GcaDQOuCFtuGo2g2DhkyaCTuWDxkKhRKU2jcI7_ByDFulcxL-aPGbXA1yRIZt1jRMQ)
 ## Summary: 
 When users created an account, they can change their password and PIN for reset the password.
 ## Items description:
