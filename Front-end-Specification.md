@@ -60,8 +60,8 @@ When user input password and confirm password, if they not match, show password 
 ***
 
 # Edit Profile
-## Feature Name
-Edit Profile
+## Term
+User logged in
 ## Edit Profile screen
 ![Edit profile screen](https://lh5.googleusercontent.com/N1Ci5eCPpTAva_HCRcTHGU3JB8NKLtLopN-8ou6P_1IcPMY4FpfRdULZJvCac-X_7TFYtyszzRvSLA4QHEVbrmiaZP0o6IiBXq0P24rl_V-vZpQ5HFLmF0zbwl-TsUGc3bdmkLOuU8wIyL-Pk835HwE)
 ## Summary
@@ -86,8 +86,8 @@ When user created account, they can edit their profile
 ***
 
 # Change User Password
-## Feature Name: 
-Change user password
+## Term: 
+User logged in
 ## Change User Password screen
 ![Change user password screen](https://lh4.googleusercontent.com/24gNnq3M8dHn6fBdqBMUylqUfi_tT9QjlWY1crespWeRgY6xdCN_FRJtahYO9obYgcCeNQlEcDA28wZW2WRD4GcaDQOuCFtuGo2g2DhkyaCTuWDxkKhRKU2jcI7_ByDFulcxL-aPGbXA1yRIZt1jRMQ)
 ## Summary: 
@@ -110,4 +110,317 @@ When users created an account, they can change their password and PIN for reset 
   * If all cases are valid, new changes will be saved into the system.
 * If Item-7 is clicked, any modifications made to the input fields will be disregarded and will not be saved.
 
+
+***
+
+# Forgot Password
+## Term: 
+User not logged in
+## Forgot Password
+![Forgot Password]()
+## Summary: 
+User forgot password and wants to reset password
+## Items description:
+* Item-1: User’s email input field
+* Item-2: Send button
+* Item-3: Login button
+## Operations:
+* When item-1 is filled:
+  * If iem-1 is left blank, an error message will be displayed indicating that email field cannot be left empty.
+  * If the entered item-1 is invalid format of email, an error message "Invalid email" will be shown.
+* If the item-2 is clicked, system will send the recover password link into this email.
+* If Item-3 is clicked, system will redirect into login page.
+
+
+***
+
+# Reset new Password
+## Term: 
+User not logged in
+## Reset new Password screen
+![Reset new Password]()
+## Summary: 
+User forgot password and wants to reset password by input new password
+## Items description:
+* Item-1: New password
+* Item-2: Confirm new password
+* Item-3: Send button
+
+## Operations:
+* If any of Item-1, Item-2 fields are left blank, an error message will be displayed indicating that these fields cannot be left empty.
+* If the entered item-1 and item-2 are not the same, an error message "New password and confirm new password must be the same!" will be shown.
+* If Item-3 is clicked:
+  * If all cases are valid, new changes will be saved into the system.
+
+
+***
+
+# Landing Page
+## Term: 
+User logged in
+## Landing Page screen
+![Landing Page screen]()
+## Summary: 
+The home page is the main entry point of a website, providing an overview and navigation to different sections and content.
+## Items description:
+* Item-1: Home page button
+* Item-2: Discovery button
+* Item-3: Dashboard button
+* Item-4: Login button
+* Item-5: Play game button
+* Item-6: Create Quizzes button
+* Item-7: About Us button
+* Item-8: Careers button
+* Item-9: FAQs button
+* Item-10: Contact us button 
+
+## Operations:
+* When item-1 is clicked, it will reload the home page (because you are in home page now)
+* When item-2 is clicked, it will redirect into the discovery page (where you can see the public quizzes)
+* When item-3 is clicked, it will redirect into the user’s dashboard page
+* When item-4 is clicked, it will redirect into the login page
+* When item-5 is clicked, it will redirect into the play game page (where you can choose the public quiz and play this game in single mode)
+* When item-6 is clicked, it will redirect into the create quizzes page
+* When item-7 is clicked, it will redirect into the about us page
+* When item-8 is clicked, it will redirect into the careers page
+* When item-9 is clicked, it will redirect into the FAQs page
+Each entity within item-10, when clicked, directs you to the respective PTQuiz social network page
+
+
+***
+
+# Discovery
+## Term: 
+User  logged in
+## Discovery screen
+![Discovery screen](Q)
+## Summary: 
+User wants to view public Quizzes of other user
+## Items description:
+* Item-1: Search
+* Item-2: Filter
+* Item-3: Quizzes
+* Item-4: Play button
+* Item-5: Add to my library button
+* Item-6: Categories of Filter
+
+## Operations:
+* If user wants to search Quizzes:
+  * User click Item-1
+  * User input name of Quizzes into Item-1
+  * System show Quizzes have name match input name entered
+* If user wants to filer Quizzes by category, click item-2:
+  * Item-2 will drop down and show categories
+  * User selects category to filter in Item-6
+  * System show Quizzes which match filter
+* If user wants to play quizz alone, click item-4:
+  * System show screen of Play Quizzes
+* If user wants to add this Quizzes into their Library, click item-5:
+  * System will add Quizzes into their library
+
+
+***
+
+# Library
+## Term: 
+User  logged in
+## Library screen
+![Library screen]()
+## Summary: 
+User wants to view their library which have quizzes
+## Items description:
+* Item-1: Library
+* Item-2: Search
+* Item-3: Sort
+* Item-4: Create Quizzes
+* Item-5: Quizzes
+* Item-6: Edit Quizzes
+* Item-7: Start Quizzes
+
+## Operations:
+* If user wants to view their library, user click Item-1
+  * if their library have not Quizzes, screen is screen 1
+  * if their library have not Quizzes, screen is screen 2
+* If user wants to search Quizzes:
+  * User click Item-2
+  * User input name of Quizzes into Item-2
+  * System show Quizzes have name match input name entered
+* If user wants to sort Quizzes by date created, click item-3:
+  * When the arrow is pointing down, the system sorts from first to last created date
+  * when the arrow is pointing up, the system sorts from last to first created date
+* If user wants to create questions for Quizzes, click item-4:
+  * System show screen of Create questions
+* If user wants to edit infor and questions in Quizzes, user clicks item-6:
+  * System show screen of Edit questions
+* If user want to start Host game in Quizzes, user clicks item-7:
+  * System show screen of Host game
+
+
+***
+
+# Info quizzes
+## Term: 
+## Info quizzes screen
+![Info quizzes screen]()
+## Summary: 
+When user create a quiz, they can get quiz info or edit it.
+## Items description:
+* Item-1: Title Quizzes input field
+* Item-2: Time input filed
+* Item-3: Category input field
+* Item-4: Level input field
+* Item-5: End data datetime input field
+* Item-6: Thumbnail image filed
+* Item-7: Cancel button
+* Item-8: Save button
+
+## Operations:
+* When item-1 or item-3 is changed:
+  * The value must be not null
+* Users can change the value in item-2, item-4, item-5, item-6:
+  * The value in item-2 must be a number
+  * The value in item-6 must be datetime format 
+* If Item-7 is clicked, any modifications made to the input fields will be disregarded and will not be saved.
+* If Item-8 is clicked:
+  * If all cases are valid, new changes will be saved into the system.
+
+
+***
+
+# Create question
+## Term: 
+
+## Create question screen
+![Create question screen]()
+## Summary: 
+
+## Items description:
+* Item-1: Change type question button 
+* Item-2: Change infor quizzes button
+* Item-3: Add media/audio input field
+* Item-4: Question input field
+* Item-5: Answers input filed
+* Item-6: Add new question button
+* Item-7: Save button
+
+## Operations:
+* Clicking the item-1 allows users to modify the type of the question.
+* The item-2 enables user to update the information of the existing quizzes.
+* The item-3 allows user to incorporate additional multimedia elements or audio content to the question.
+* The item-4 is where user can enter or modify the text of a question.
+* The item-5 is designed for entering or editing the options for a question.
+* Clicking the item-6 button creates a new blank question field for user to fill in.
+* The item-7 button commits any changes made, ensuring user’s updates are securely stored.
+
+
+***
+
+# Waiting ( Participant )
+## Term: 
+User logged in
+## Waiting ( Participant ) screen
+![Waiting ( Participant ) screen]()
+## Summary: 
+After user joins game of another, system show screen of waiting game, which include other players
+## Items description:
+
+## Operations:
+
+
+***
+
+# Waiting ( Host user )
+## Term: 
+User logged in and host game
+## Waiting ( Host user ) screen
+![Waiting ( Host user ) screen]()
+## Summary: 
+After user host game, system show screen of waiting game, which include other players
+## Items description:
+* Item-1: Start game button
+* Item-2: Link of game
+* Item-3: QR of game
+* Item-4: Kick user
+* Item-5: End game button
+
+## Operations:
+* User wants to start game, click item-1, system show screen of Playing
+* If host wants to kick a user, click Item-4, that user will not allow play game
+* If user wants to end game, click item-5, system will go out to Home page
+
+
+***
+
+# Playing game (user)
+## Term: 
+
+##  Playing game (user) screen
+![ Playing game (user) screen]()
+## Summary: 
+
+## Items description:
+* Item-1: Process quiz (number of question alreadly done, number of question remaining)
+* Item-2: Timespan countdown
+* Item-3: Question data text field
+* Item-4: Answers data field
+
+## Operations:
+* The item-1 display informs you of the number of questions you've already completed and the number of questions remaining in the current quiz.
+* The item-2 shows the remaining time you have left to complete the quiz.
+* The item-3 displays the current question you need to answer.
+* The item-4 shows the answer options for the current question.
+
+
+***
+
+# Playing game (host)
+## Term: 
+
+## Playing game (host) screen
+![Playing game (host) screen]()
+## Summary: 
+
+## Items description:
+* Item-1: Process quiz (number of question alreadly done, number of question remaining)
+* Item-2: Timespan countdown
+* Item-3: Question data text field
+* Item-4: Answers data field
+* Item-5: End game button
+* Item-6: Next question button
+
+## Operations:
+
+
+***
+
+# End game( participant )
+## Term: 
+User logged in and join game of another
+## End game( participant ) screen
+![End game( participant ) screen]()
+## Summary: 
+After end game, system will show screen include rank and score of user
+
+## Items description:
+* Item-1: Exit game button
+## Operations:
+* If user wants to exit screen of end game, click item-1, system will go out to Home page
+
+
+
+***
+
+# End game( Host user)
+## Term: 
+User logged in
+## End game( Host user) screen
+![End game( Host user) screen]()
+## Summary: 
+After end game, system show screen of end game, which include rank and score of all players, and top 3 user
+## Items description:
+* Item-1: Exit button
+## Operations:
+* If user wants to exit screen of end game, click item-1, system will go out to Home page
+
+***
 
