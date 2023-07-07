@@ -1,18 +1,18 @@
 # Login
-**Term**
-User not logged in
-**Login screen**
+**Term**\
+User not logged in\
+**Login screen**\
 ![Login screen](https://lh6.googleusercontent.com/iXQYWwMdbaOXi2ULkyooUozx6nq5SaLFzjbgE6ZKWMWxGHjaCgogR04p6NMk_MvQtt8Wj4IS7WJp2uYVF-aHzjW4IeMY1F5faG1LlwCou1lRM6ostV8fa0kBhivCl2z4SAWIQ9JGkwuq5E7-XBiOKdw)\
-**Summary**
-User want to use functions in PTQuiz
-**Items description**
+**Summary**\
+User want to use functions in PTQuiz\
+**Items description**\
 * Item-1: OAuth Login
 * Item-2: Email Input 
 * Item-3: Password Input 
 * Item-4: Login Button
 * Item-5: Forgot password function
 * Item-6: Sign In
-**Operation**
+**Operation**\
 * If user want to use OAuth to login : 
   * User click Item-1 is login by Google or FaceBook
 * If user want to use Email and Password to login:
@@ -30,13 +30,13 @@ When user input wrong email or password, show wrong email or password message
 ***
 
 # Sign Up
-**Term**
-User doesn’t have account
-**Sign up screen**
-![Sign up screen](https://lh5.googleusercontent.com/cHbogSfW0DJe1Ng283C57EXDIggzZcIn25qQcdjMcSPQhrO9SBogVWUVi75Mw9qufDn5Ba2DrZoSbZo5mL8QbGHIkR0ct15UBtn_kkCscMDamPgG6ujQSOYzT4FxoK2zui0FBcOl-nE9FL_yBE47i_Q)
-**Summary**
-User want to have account and  use functions in PTQuizz
-**Items description**
+**Term**\
+User doesn’t have account\
+**Sign up screen**\
+![Sign up screen](https://lh5.googleusercontent.com/cHbogSfW0DJe1Ng283C57EXDIggzZcIn25qQcdjMcSPQhrO9SBogVWUVi75Mw9qufDn5Ba2DrZoSbZo5mL8QbGHIkR0ct15UBtn_kkCscMDamPgG6ujQSOYzT4FxoK2zui0FBcOl-nE9FL_yBE47i_Q)\
+**Summary**\
+User want to have account and  use functions in PTQuizz\
+**Items description**\
 * Item-1: Username input
 * Item-2: Email input
 * Item-3: PIN input
@@ -44,7 +44,7 @@ User want to have account and  use functions in PTQuizz
 * Item-5: Confirm password Input
 * Item-6: Sign Up button
 * Item-7: Login
-**Operation**
+**Operation**\
 * If user doesn’t have account:
   * User input username into Item-1
   * User input Email into Item-2
@@ -54,19 +54,19 @@ User want to have account and  use functions in PTQuizz
 * If user have account:
   * User click Item-6
   * System show Login screen
-Note
-When user input password and confirm password, if they not match, show password and confirm password is not match  message
+Note\
+When user input password and confirm password, if they not match, show password and confirm password is not match  message\
 
 ***
 
 # Edit Profile
-**Term**
-User logged in
-**Edit Profile screen**
-![Edit profile screen](https://lh5.googleusercontent.com/N1Ci5eCPpTAva_HCRcTHGU3JB8NKLtLopN-8ou6P_1IcPMY4FpfRdULZJvCac-X_7TFYtyszzRvSLA4QHEVbrmiaZP0o6IiBXq0P24rl_V-vZpQ5HFLmF0zbwl-TsUGc3bdmkLOuU8wIyL-Pk835HwE)
-**Summary**
-When user created account, they can edit their profile
-**Items description**
+**Term**\
+User logged in\
+**Edit Profile screen**\
+![Edit profile screen](https://lh5.googleusercontent.com/N1Ci5eCPpTAva_HCRcTHGU3JB8NKLtLopN-8ou6P_1IcPMY4FpfRdULZJvCac-X_7TFYtyszzRvSLA4QHEVbrmiaZP0o6IiBXq0P24rl_V-vZpQ5HFLmF0zbwl-TsUGc3bdmkLOuU8wIyL-Pk835HwE)\
+**Summary**\
+When user created account, they can edit their profile\
+**Items description**\
 * Item-1: Edit Profile button
 * Item-2: Avatar User Picture
 * Item-3: Username field
@@ -74,7 +74,7 @@ When user created account, they can edit their profile
 * Item-5: Email field
 * Item-6: Save changes button
 * Item-7: Cancel button
-**Operation**s
+**Operation**s\
 * When on the Edit Profile page, users have the ability to alter their avatar by clicking on Item-2. 
 * Other details such as Username (Item-3), Full Name (Item-4), and Email (Item-5) can also be modified by entering new values in the corresponding fields.
 * If Item-6 is clicked:
@@ -87,11 +87,11 @@ When user created account, they can edit their profile
 
 # Change User Password
 **Term:**\
-User logged in
-**Change User Password screen**
-![Change user password screen](https://lh4.googleusercontent.com/24gNnq3M8dHn6fBdqBMUylqUfi_tT9QjlWY1crespWeRgY6xdCN_FRJtahYO9obYgcCeNQlEcDA28wZW2WRD4GcaDQOuCFtuGo2g2DhkyaCTuWDxkKhRKU2jcI7_ByDFulcxL-aPGbXA1yRIZt1jRMQ)
+User logged in\
+**Change User Password screen**\
+![Change user password screen](https://lh4.googleusercontent.com/24gNnq3M8dHn6fBdqBMUylqUfi_tT9QjlWY1crespWeRgY6xdCN_FRJtahYO9obYgcCeNQlEcDA28wZW2WRD4GcaDQOuCFtuGo2g2DhkyaCTuWDxkKhRKU2jcI7_ByDFulcxL-aPGbXA1yRIZt1jRMQ)\
 **Summary:**\
-When users created an account, they can change their password and PIN for reset the password.
+When users created an account, they can change their password and PIN for reset the password.\
 **Items description:**\
 * Item-1: Change password button
 * Item-2: PIN field
@@ -115,11 +115,11 @@ When users created an account, they can change their password and PIN for reset 
 
 # Forgot Password
 **Term:**\
-User not logged in
+User not logged in\
 **Forgot Password**
-![Forgot Password](https://lh6.googleusercontent.com/4wUbndNEZTcZTxeANa4ldU6zyDNDlm6_V3iQ-if4fI92J_c-PBUgn80H7dxQR7NFEU084LTKZV3_rMq_iPUC_bGfwz09I7VkAjBHJfxz7asc5_WayAE-JkqS6Jo8-5rKB8Q7TL05sbJGqM2a9RXx1rw)
+![Forgot Password](https://lh6.googleusercontent.com/4wUbndNEZTcZTxeANa4ldU6zyDNDlm6_V3iQ-if4fI92J_c-PBUgn80H7dxQR7NFEU084LTKZV3_rMq_iPUC_bGfwz09I7VkAjBHJfxz7asc5_WayAE-JkqS6Jo8-5rKB8Q7TL05sbJGqM2a9RXx1rw)\
 **Summary:**\
-User forgot password and wants to reset password
+User forgot password and wants to reset password\
 **Items description:**\
 * Item-1: User’s email input field
 * Item-2: Send button
@@ -136,11 +136,11 @@ User forgot password and wants to reset password
 
 # Reset new Password
 **Term:**\
-User not logged in
-**Reset new Password screen**
-![Reset new Password](https://lh3.googleusercontent.com/Le5n9Y3p-lWYPdzWejpCF9hQrfeTID022yLJBloap90Xt1zDTE5K5_RwPTyqGld4v4FpTxlD1-OJc8D6lhgLOlrX3HeZktbjW7dO0Nae7YSd5BhEqCiytSvswPi6BmPVpERYbS5xmiVdlFSrVdZ8Iyc)
+User not logged in\
+**Reset new Password screen**\
+![Reset new Password](https://lh3.googleusercontent.com/Le5n9Y3p-lWYPdzWejpCF9hQrfeTID022yLJBloap90Xt1zDTE5K5_RwPTyqGld4v4FpTxlD1-OJc8D6lhgLOlrX3HeZktbjW7dO0Nae7YSd5BhEqCiytSvswPi6BmPVpERYbS5xmiVdlFSrVdZ8Iyc)\
 **Summary:**\
-User forgot password and wants to reset password by input new password
+User forgot password and wants to reset password by input new password\
 **Items description:**\
 * Item-1: New password
 * Item-2: Confirm new password
@@ -157,11 +157,11 @@ User forgot password and wants to reset password by input new password
 
 # Landing Page
 **Term:**\
-User logged in
-**Landing Page screen**
-![Landing Page screen](https://lh4.googleusercontent.com/yeym7KNyYYFTVxknT3hrLbjEGQk1X6mwomGe_kiwYbiwISXb3LJcZckeie5-KMUGnfwlDyU9GBt_SLl5P_kL2rKyj6M9kK2lgv476LdP9Ghn-e33qrsui1WXi5NMAO1mc8yT9asd2JyQam7BiAJ5Ma4)
+User logged in\
+**Landing Page screen**\
+![Landing Page screen](https://lh4.googleusercontent.com/yeym7KNyYYFTVxknT3hrLbjEGQk1X6mwomGe_kiwYbiwISXb3LJcZckeie5-KMUGnfwlDyU9GBt_SLl5P_kL2rKyj6M9kK2lgv476LdP9Ghn-e33qrsui1WXi5NMAO1mc8yT9asd2JyQam7BiAJ5Ma4)\
 **Summary:**\
-The home page is the main entry point of a website, providing an overview and navigation to different sections and content.
+The home page is the main entry point of a website, providing an overview and navigation to different sections and content.\
 **Items description:**\
 * Item-1: Home page button
 * Item-2: Discovery button
@@ -191,11 +191,11 @@ Each entity within item-10, when clicked, directs you to the respective PTQuiz s
 
 # Discovery
 **Term:**\
-User  logged in
+User  logged in\
 **Discovery screen**
-![Discovery screen](https://lh3.googleusercontent.com/qvhRjBUzsbMaAeJfFqZiqTlxdo9Yh0Y5vT0or0NRCkbZfAEaLuky4KJkSzkswspvIpRXAzSpgGsKWoY9EvBWLeCqXYf-jbZCDce5qAJGWfF8hu2hjdOFJuj-514Hja4FJRxE3S-94nd0w9DjBoUWW8o)
+![Discovery screen](https://lh3.googleusercontent.com/qvhRjBUzsbMaAeJfFqZiqTlxdo9Yh0Y5vT0or0NRCkbZfAEaLuky4KJkSzkswspvIpRXAzSpgGsKWoY9EvBWLeCqXYf-jbZCDce5qAJGWfF8hu2hjdOFJuj-514Hja4FJRxE3S-94nd0w9DjBoUWW8o)\
 **Summary:**\
-User wants to view public Quizzes of other user
+User wants to view public Quizzes of other user\
 **Items description:**\
 * Item-1: Search
 * Item-2: Filter
@@ -223,12 +223,12 @@ User wants to view public Quizzes of other user
 
 # Library
 **Term:**\
-User  logged in
-**Library screen**
-![Library screen 1](https://lh6.googleusercontent.com/QGQSmSJkXUcThK9S190lICstbOXNQsByu-Y_YKdJTWohoAY7TBnU60f3FNycQ0E9mciQQqGHSJQItRolvLZ19fy4qEn3a61On8D0dYXNtCLziKmGOJMp12cGn353SQkGZ5vH-fx-QKHdcBJ2JX7UhBQ)
-![Library screen 2](https://lh5.googleusercontent.com/9eS9HcIzvO0nUbFEtV66bFsYCzlv5F7F9hgoeG5m6q6kmQeoF7q1aALn5vJQ6T9fN_LYqnKVImRy3B5Ye0WDYJA2xfX6WHOjNvwUJ6KWvQtegU203w6A1kfgdrDf4q_tzHYCzmFMbKiOkYy0l9dY9cc)
+User  logged in\
+**Library screen**\
+![Library screen 1](https://lh6.googleusercontent.com/QGQSmSJkXUcThK9S190lICstbOXNQsByu-Y_YKdJTWohoAY7TBnU60f3FNycQ0E9mciQQqGHSJQItRolvLZ19fy4qEn3a61On8D0dYXNtCLziKmGOJMp12cGn353SQkGZ5vH-fx-QKHdcBJ2JX7UhBQ)\
+![Library screen 2](https://lh5.googleusercontent.com/9eS9HcIzvO0nUbFEtV66bFsYCzlv5F7F9hgoeG5m6q6kmQeoF7q1aALn5vJQ6T9fN_LYqnKVImRy3B5Ye0WDYJA2xfX6WHOjNvwUJ6KWvQtegU203w6A1kfgdrDf4q_tzHYCzmFMbKiOkYy0l9dY9cc)\
 **Summary:**\
-User wants to view their library which have quizzes
+User wants to view their library which have quizzes\
 **Items description:**\
 * Item-1: Library
 * Item-2: Search
@@ -261,11 +261,11 @@ User wants to view their library which have quizzes
 
 # Info quizzes
 **Term:**\
-User logged in
-**Info quizzes screen**
-![Info quizzes screen](https://lh5.googleusercontent.com/GntXAio6-wTw5gPzkvD93oc7iUpn5VVmaQs_jfgfPIYJnXhVJccMZ0A7LoIaWdEcJeZnAEj100_mVrSFxUkc1atu64aoCNaXh9fefQK6FO47nctRKEfvdci6m9j-afa5PsXl4qdvtssv6FPQkTO5xKQ)
+User logged in\
+**Info quizzes screen**\
+![Info quizzes screen](https://lh5.googleusercontent.com/GntXAio6-wTw5gPzkvD93oc7iUpn5VVmaQs_jfgfPIYJnXhVJccMZ0A7LoIaWdEcJeZnAEj100_mVrSFxUkc1atu64aoCNaXh9fefQK6FO47nctRKEfvdci6m9j-afa5PsXl4qdvtssv6FPQkTO5xKQ)\
 **Summary:**\
-When user create a quiz, they can get quiz info or edit it.
+When user create a quiz, they can get quiz info or edit it.\
 **Items description:**\
 * Item-1: Title Quizzes input field
 * Item-2: Time input filed
@@ -291,11 +291,11 @@ When user create a quiz, they can get quiz info or edit it.
 
 # Create question
 **Term:**\
-User logged in
-**Create question screen**
-![Create question screen](https://lh5.googleusercontent.com/3h82TT1ZOr6M9dmKC6HX1xAvOJ1_yV-iTzs3m4fcrx-gpISy79rP8aFuDHsjT5uTIAd4Qa1dY6l_BGrUuBHi30rm2HXZg_HYtYf7bOdRVW23Sw3Bk61vuhPmz7Ik6G1_XDsHxsHr8BTpHZx2Ow_RJuM)
+User logged in\
+**Create question screen**\
+![Create question screen](https://lh5.googleusercontent.com/3h82TT1ZOr6M9dmKC6HX1xAvOJ1_yV-iTzs3m4fcrx-gpISy79rP8aFuDHsjT5uTIAd4Qa1dY6l_BGrUuBHi30rm2HXZg_HYtYf7bOdRVW23Sw3Bk61vuhPmz7Ik6G1_XDsHxsHr8BTpHZx2Ow_RJuM)\
 **Summary:**\
-User wants to create new questions for Quizzes
+User wants to create new questions for Quizzes\
 **Items description:**\
 * Item-1: Change type question button 
 * Item-2: Change infor quizzes button
@@ -319,11 +319,11 @@ User wants to create new questions for Quizzes
 
 # Waiting ( Participant )
 **Term:**\
-User logged in
-**Waiting ( Participant ) screen**
-![Waiting ( Participant ) screen](https://lh3.googleusercontent.com/heKn_ijCXOUlML3JGV3kHd2qDErxySHo_OsYVGqK1PrQ4g2db2P2-ob0mz7dzoqHd2x0TrPCU6WtNYoYZV9Z-J_w3uF0W5vyr3z7hg3yoiCrEghl5J1Q8ftKXh0aJtOsA--gmLQ1k9CZ1_pIOf9OrOs)
+User logged in\
+**Waiting ( Participant ) screen**\
+![Waiting ( Participant ) screen](https://lh3.googleusercontent.com/heKn_ijCXOUlML3JGV3kHd2qDErxySHo_OsYVGqK1PrQ4g2db2P2-ob0mz7dzoqHd2x0TrPCU6WtNYoYZV9Z-J_w3uF0W5vyr3z7hg3yoiCrEghl5J1Q8ftKXh0aJtOsA--gmLQ1k9CZ1_pIOf9OrOs)\
 **Summary:**\
-After user joins game of another, system show screen of waiting game, which include other players
+After user joins game of another, system show screen of waiting game, which include other players\
 **Items description:**\
 
 **Operations:**\
@@ -333,11 +333,11 @@ After user joins game of another, system show screen of waiting game, which incl
 
 # Waiting ( Host user )
 **Term:**\
-User logged in and host game
-**Waiting ( Host user ) screen**
-![Waiting ( Host user ) screen](https://lh3.googleusercontent.com/7txz_IcbNKiMM4ZdPzb2PFbmyIx2qhIrquQXJBtDwKkkeEBsVm0W-dPu1u9U-rURb0XAYa4yXKND3zWU2xjPCRKryAEi1zL2RGe0J6HfbKd4MAxzNMb5Q2knZCKhilCkzf8W0Nrbaj3IBDsJCSVzABs)
+User logged in and host game\
+**Waiting ( Host user ) screen**\
+![Waiting ( Host user ) screen](https://lh3.googleusercontent.com/7txz_IcbNKiMM4ZdPzb2PFbmyIx2qhIrquQXJBtDwKkkeEBsVm0W-dPu1u9U-rURb0XAYa4yXKND3zWU2xjPCRKryAEi1zL2RGe0J6HfbKd4MAxzNMb5Q2knZCKhilCkzf8W0Nrbaj3IBDsJCSVzABs)\
 **Summary:**\
-After user host game, system show screen of waiting game, which include other players
+After user host game, system show screen of waiting game, which include other players\
 **Items description:**\
 * Item-1: Start game button
 * Item-2: Link of game
@@ -355,11 +355,11 @@ After user host game, system show screen of waiting game, which include other pl
 
 # Playing game (user)
 **Term:**\
-User logged in
-** Playing game (user) screen**
-![ Playing game (user) screen](https://lh5.googleusercontent.com/1T1VL3TWkFVzWfG8d_p7W6GrKyROZtFpXTL40q98agSyQUInptUeDQqqNHJ6jaAgsyZAogXh74iNicHylH3NgHVf4KwF8aXX90H7JTk22atgAupY53dBwbQCqlxViMndIAnHR1fLJ5JUba9HIX65FFM)
+User logged in\
+** Playing game (user) screen**\
+![ Playing game (user) screen](https://lh5.googleusercontent.com/1T1VL3TWkFVzWfG8d_p7W6GrKyROZtFpXTL40q98agSyQUInptUeDQqqNHJ6jaAgsyZAogXh74iNicHylH3NgHVf4KwF8aXX90H7JTk22atgAupY53dBwbQCqlxViMndIAnHR1fLJ5JUba9HIX65FFM)\
 **Summary:**\
-User joined game of another and play game
+User joined game of another and play game\
 **Items description:**\
 * Item-1: Process quiz (number of question alreadly done, number of question remaining)
 * Item-2: Timespan countdown
@@ -377,11 +377,11 @@ User joined game of another and play game
 
 # Playing game (host)
 **Term:**\
-User logged in
-**Playing game (host) screen**
-![Playing game (host) screen](https://lh4.googleusercontent.com/hk0Ja0n8xJBweyXPl1vCbg1wwQ1IqtaxIy4lt2jx_wiabhXI-PkfTWN8dereTDnoaX23nFmvgctYAJKCYQbCURZwOhcMxiJAneAgNc_j3s-JiR4DhtUZ2aBp0c5-D0HDYlgT_d-XLP2geL0L6UY3JQY)
+User logged in\
+**Playing game (host) screen**\
+![Playing game (host) screen](https://lh4.googleusercontent.com/hk0Ja0n8xJBweyXPl1vCbg1wwQ1IqtaxIy4lt2jx_wiabhXI-PkfTWN8dereTDnoaX23nFmvgctYAJKCYQbCURZwOhcMxiJAneAgNc_j3s-JiR4DhtUZ2aBp0c5-D0HDYlgT_d-XLP2geL0L6UY3JQY)\
 **Summary:**\
-User host game and manage the game
+User host game and manage the game\
 **Items description:**\
 * Item-1: Process quiz (number of question alreadly done, number of question remaining)
 * Item-2: Timespan countdown
@@ -397,11 +397,11 @@ User host game and manage the game
 
 # End game( participant )
 **Term:**\
-User logged in and join game of another
-**End game( participant ) screen**
-![End game( participant ) screen](https://lh3.googleusercontent.com/GOo_pRYldt9835EWAOxZOaJ8ZXudBLAyAVTz38RnBj9mc-ERTWKocvwtZjVAd6EMFqq8MDziEnmE2dDxdUIt5RrgBz3mByVJvlKj51DnFUZrdhB5uO8bdbd5HcVwg_T-9VIL76oZ8L_jggTETpXwGV4)
+User logged in and join game of another\
+**End game( participant ) screen**\
+![End game( participant ) screen](https://lh3.googleusercontent.com/GOo_pRYldt9835EWAOxZOaJ8ZXudBLAyAVTz38RnBj9mc-ERTWKocvwtZjVAd6EMFqq8MDziEnmE2dDxdUIt5RrgBz3mByVJvlKj51DnFUZrdhB5uO8bdbd5HcVwg_T-9VIL76oZ8L_jggTETpXwGV4)\
 **Summary:**\
-After end game, system will show screen include rank and score of user
+After end game, system will show screen include rank and score of user\
 
 **Items description:**\
 * Item-1: Exit game button
@@ -413,12 +413,12 @@ After end game, system will show screen include rank and score of user
 ***
 
 # End game( Host user)
-**Term**
-User logged in
-**End game( Host user) screen**
-![End game( Host user) screen](https://lh5.googleusercontent.com/P1S-t0Q7X0PLj9c1vHndHaKakZyrrg7E8kTIX-rDW-oACJ8EPBd_jHHChwc0F36hGA0YZKOWCpyy8uTUiDhC5PnHXy1R1HxTcLGLxXDjdHomvx6873YHwICymaRNYsG8IuymHBpCnIK9e2tmEg5WIG4)
+**Term**\
+User logged in\
+**End game( Host user) screen**\
+![End game( Host user) screen](https://lh5.googleusercontent.com/P1S-t0Q7X0PLj9c1vHndHaKakZyrrg7E8kTIX-rDW-oACJ8EPBd_jHHChwc0F36hGA0YZKOWCpyy8uTUiDhC5PnHXy1R1HxTcLGLxXDjdHomvx6873YHwICymaRNYsG8IuymHBpCnIK9e2tmEg5WIG4)\
 **Summary:**\
-After end game, system show screen of end game, which include rank and score of all players, and top 3 user
+After end game, system show screen of end game, which include rank and score of all players, and top 3 user\
 **Items description:**\
 * Item-1: Exit button
 **Operations:**\
