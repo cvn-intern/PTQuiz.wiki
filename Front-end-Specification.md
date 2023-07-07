@@ -11,7 +11,7 @@ User want to use functions in PTQuiz\
 * Item-3: Password Input 
 * Item-4: Login Button
 * Item-5: Forgot password function
-* Item-6: Sign In
+* Item-6: Sign In\
 **Operation**\
 * If user want to use OAuth to login : 
   * User click Item-1 is login by Google or FaceBook
