@@ -322,7 +322,7 @@ User wants to create new questions for Quizzes
 ## Term: 
 User logged in
 ## Waiting ( Participant ) screen
-![Waiting ( Participant ) screen](https://lh3.googleusercontent.com/heKn_ijCXOUlML3JGV3kHd2qDErxySHo_OsYVGqK1PrQ4g2db2P2-ob0mz7dzoqHd2x0TrPCU6WtNYoYZV9Z-J_w3uF0W5vyr3z7hg3yoiCrEghl5J1Q8ftKXh0aJtOsA--gmLQ1k9CZ1_pIOf9OrOs)
+![Waiting ( Participant ) screen](https://lh3.googleusercontent.com/YMNQp1NS8VEL0pbd5a_ChPVu5ZYdya6FvA7x1FsPsH0VqkZJku2AZ_N6GHADq94_I9g4GVfYmVTKszqH7NrVFDBbjinxwGWSQyvbErWhTlPUBqHjB0ReCB_h04zW4pr9GffKSWgz_M3jy53OSWpCaos)
 ## Summary: 
 After user joins game of another, system show screen of waiting game, which include other players
 ## Items description:
@@ -336,7 +336,7 @@ After user joins game of another, system show screen of waiting game, which incl
 ## Term: 
 User logged in and host game
 ## Waiting ( Host user ) screen
-![Waiting ( Host user ) screen](https://lh3.googleusercontent.com/7txz_IcbNKiMM4ZdPzb2PFbmyIx2qhIrquQXJBtDwKkkeEBsVm0W-dPu1u9U-rURb0XAYa4yXKND3zWU2xjPCRKryAEi1zL2RGe0J6HfbKd4MAxzNMb5Q2knZCKhilCkzf8W0Nrbaj3IBDsJCSVzABs)
+![Waiting ( Host user ) screen](https://lh4.googleusercontent.com/qWDSI1stZ-dH06pIKO_aBP0N3hR6mqofbZCv3UVPXspgbZUAX1RNQf5L8CGVBBMYDN4-wrX2R9Gsk8nHT0oZe1VbU8Pxp14rUAsJR915XxT9aNyrtaSs_dN5KXSlxbd6uXeywOS68YA9W78lCDkDStg)
 ## Summary: 
 After user host game, system show screen of waiting game, which include other players
 ## Items description:
