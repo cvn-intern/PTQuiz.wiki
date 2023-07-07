@@ -193,7 +193,8 @@ Each entity within item-10, when clicked, directs you to the respective PTQuiz s
 ## Term: 
 User  logged in
 ## Discovery screen
-![Discovery screen](https://lh3.googleusercontent.com/qvhRjBUzsbMaAeJfFqZiqTlxdo9Yh0Y5vT0or0NRCkbZfAEaLuky4KJkSzkswspvIpRXAzSpgGsKWoY9EvBWLeCqXYf-jbZCDce5qAJGWfF8hu2hjdOFJuj-514Hja4FJRxE3S-94nd0w9DjBoUWW8o)
+![Discovery screen 1](https://lh5.googleusercontent.com/2xsSL2JwNvartqFnqkSQqhiRFzz0Z9qIZnyMNmQca9LaBDoAgSNiI4Vvif6N9-hf4mGT1gQVqZAriq3za9RE2oRGLUtugwWrHlYBiugJqnCd-nHvS6stZsh6S8ZQJJRxd5mWXwPsTkUm8IQ48rOybbM)
+![Discovery screen 2](https://lh6.googleusercontent.com/DJTLBPgKQYL9AlnqAaRY3WdPRj3cLgCwscNE3TF3NeeDjGDb5jtHumhpKH34LixYBELhWFZQpx-ajqt-1WUS2IizvmiRAdrJgrPdrC6nnG0KhjFP9pvQH1eq1KWuGCPvPY8U1Y2sWHCkhUS7lDh0N6E)
 ## Summary: 
 User wants to view public Quizzes of other user
 ## Items description:
@@ -225,8 +226,8 @@ User wants to view public Quizzes of other user
 ## Term: 
 User  logged in
 ## Library screen
-![Library screen 1](https://lh6.googleusercontent.com/QGQSmSJkXUcThK9S190lICstbOXNQsByu-Y_YKdJTWohoAY7TBnU60f3FNycQ0E9mciQQqGHSJQItRolvLZ19fy4qEn3a61On8D0dYXNtCLziKmGOJMp12cGn353SQkGZ5vH-fx-QKHdcBJ2JX7UhBQ)
-![Library screen 2](https://lh5.googleusercontent.com/9eS9HcIzvO0nUbFEtV66bFsYCzlv5F7F9hgoeG5m6q6kmQeoF7q1aALn5vJQ6T9fN_LYqnKVImRy3B5Ye0WDYJA2xfX6WHOjNvwUJ6KWvQtegU203w6A1kfgdrDf4q_tzHYCzmFMbKiOkYy0l9dY9cc)
+![Library screen 1](https://lh3.googleusercontent.com/AJKEnvCjv-3eK7Jv7mrF6bvPBYKmTm2d7FUkTpWukYPHy9XjkoC3fh0TVoqEO5gfwQ50xFNuTODhufaotUItpvs0lP9IQ_R-5CELZhzlqR3xo385GD_v3wz8xvIG8Z1wGpMmdXQNuMi0rM87tFw167I)
+![Library screen 2](https://lh6.googleusercontent.com/rzQXxN5s1atoN6Y4_CciQPPDUJQ6gcmwWPiqBFoLJgBte0zrxo9ud-FUUOtODQNEQWQeKP5rMdeESZoEF_QLeAQjEQZg78AVBMIePFflmjB7D5coH98CPFHWOq6WHDc7PYfJMsfft79GcyzDmEzfMU0)
 ## Summary: 
 User wants to view their library which have quizzes
 ## Items description:
