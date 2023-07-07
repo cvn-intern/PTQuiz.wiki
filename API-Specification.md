@@ -17,7 +17,7 @@
 POST /api/auth/register
 ```
 
-Description: Register a new user with email, username, and password and send verification token to email registered.
+Description: Register a new user with email, username, and password and send verification link to email registered.
 
 Request body:
 
@@ -52,7 +52,7 @@ Response body:
 ```
 
 Response codes:
-| S tatus Code | Message | Description |
+| Status Code | Message | Description |
 | ------------- | ------------------------------------------------ | ---------------------------------------------- |
 | 201 | Registered successfully, please check verification link in your email | Register successfully, sent verification link to registered email |
 400 | Validation failed | Validate request body with constraints and throw errors if any |
