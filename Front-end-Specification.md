@@ -1,5 +1,5 @@
 # Login
-**Term**
+**Term**\
 User not logged in
 **Login screen**
 ![Login screen](https://lh6.googleusercontent.com/iXQYWwMdbaOXi2ULkyooUozx6nq5SaLFzjbgE6ZKWMWxGHjaCgogR04p6NMk_MvQtt8Wj4IS7WJp2uYVF-aHzjW4IeMY1F5faG1LlwCou1lRM6ostV8fa0kBhivCl2z4SAWIQ9JGkwuq5E7-XBiOKdw)
