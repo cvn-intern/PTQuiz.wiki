@@ -1,6 +1,6 @@
 - [1. Login](#1-login)
 - [2. Sign Up](#2-sign-up)
-- [3. Edit Profile](#3-edit-profil
+- [3. Edit Profile](#3-edit-profile)
 - [4. Change User Password](#4-change-user-password)
 - [5. Forgot Password](#5-forgot-password)
 - [6. Reset new Password](#6-reset-new-password)
