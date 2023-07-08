@@ -180,7 +180,7 @@ When user input password and confirm password, if they not match, show password 
 ## 3.1. Term
 User logged in
 ## 3.2. Edit Profile screen
-![Edit profile screen](https://lh5.googleusercontent.com/N1Ci5eCPpTAva_HCRcTHGU3JB8NKLtLopN-8ou6P_1IcPMY4FpfRdULZJvCac-X_7TFYtyszzRvSLA4QHEVbrmiaZP0o6IiBXq0P24rl_V-vZpQ5HFLmF0zbwl-TsUGc3bdmkLOuU8wIyL-Pk835HwE)
+![Edit profile screen](https://lh6.googleusercontent.com/RZWp7vVMqrR-gORyT2Qz_sPjPx1G0sr2JcjYzhFn_dRe1ORxljFNXqhTefvcrmmASWorD12nZmiUUPlIdEU2aImhkXppoMjge5v5XtPvVlmN1soePBEzx6nupmnj4vHEkW5zwQsYRFntmlAsBUzyirY)
 ## 3.3. Summary
 When user created account, they can edit their profile
 ## 3.4. Items description
@@ -206,7 +206,7 @@ When user created account, they can edit their profile
 ## 4.1. Term: 
 User logged in
 ## 4.2. Change User Password screen
-![Change user password screen](https://lh4.googleusercontent.com/24gNnq3M8dHn6fBdqBMUylqUfi_tT9QjlWY1crespWeRgY6xdCN_FRJtahYO9obYgcCeNQlEcDA28wZW2WRD4GcaDQOuCFtuGo2g2DhkyaCTuWDxkKhRKU2jcI7_ByDFulcxL-aPGbXA1yRIZt1jRMQ)
+![Change user password screen](https://lh5.googleusercontent.com/lzRxFp5mz_4wD-lL4wkq8iWNGi5Kga6aqljN_9FyL3CRsdc2jnV24kWS8OwMKNU-BBLWGtDRTyYkRrzGw4Q6Awgnm6L1gnQW8HcTBQa-J2gGgQytwDrIPN3uaai2gHw3_tNivU7iPwdzHXo-iGtPHQA)
 ## 4.3. Summary: 
 When users created an account, they can change their password and PIN for reset the password.
 ## 4.4. Items description:
@@ -234,7 +234,7 @@ When users created an account, they can change their password and PIN for reset 
 ## 5.1. Term: 
 User not logged in
 ## 5.2. Forgot Password
-![Forgot Password](https://lh6.googleusercontent.com/4wUbndNEZTcZTxeANa4ldU6zyDNDlm6_V3iQ-if4fI92J_c-PBUgn80H7dxQR7NFEU084LTKZV3_rMq_iPUC_bGfwz09I7VkAjBHJfxz7asc5_WayAE-JkqS6Jo8-5rKB8Q7TL05sbJGqM2a9RXx1rw)
+![Forgot Password](https://lh4.googleusercontent.com/fcU9uJc-YyHw_QsfIsZUpbBWlbnkxPMNdRYJxkhrLRGbLvBq7rCaa-0YK6QKOz4zqMGuQnb7PNCC1a7ZU_l9NpmEfd9sVPc3gC2Ifgch7QQ5zTzeHV3f4Z-CAeHLjdxDJ2NHeSWzm0zEnguD21qMbf8)
 ## 5.3. Summary: 
 User forgot password and wants to reset password
 ## 5.4. Items description:
@@ -255,7 +255,7 @@ User forgot password and wants to reset password
 ## 6.1. Term: 
 User not logged in
 ## 6.2. Reset new Password screen
-![Reset new Password](https://lh3.googleusercontent.com/Le5n9Y3p-lWYPdzWejpCF9hQrfeTID022yLJBloap90Xt1zDTE5K5_RwPTyqGld4v4FpTxlD1-OJc8D6lhgLOlrX3HeZktbjW7dO0Nae7YSd5BhEqCiytSvswPi6BmPVpERYbS5xmiVdlFSrVdZ8Iyc)
+![Reset new Password](https://lh6.googleusercontent.com/vwYUW1HkWFsbJc-qsP11PgJv96WtPi9ZsotQjCkBx7G19jxAEkf_2l1S1XRvrdJDccqeSoQIfTl9Hhd-Biiv9qQNLXH2FXtzINoLbA3hg96cZN0LO-vQjsOHE-xnZuBIFdHJ_fxZx-X6HLMnWXfnBNo)
 ## 6.3. Summary: 
 User forgot password and wants to reset password by input new password
 ## 6.4. Items description:
@@ -381,29 +381,31 @@ User wants to view their library which have quizzes
 ## 10.1. Term: 
 User logged in
 ## 10.2. Info quizzes screen
-![Info quizzes screen](https://lh5.googleusercontent.com/GntXAio6-wTw5gPzkvD93oc7iUpn5VVmaQs_jfgfPIYJnXhVJccMZ0A7LoIaWdEcJeZnAEj100_mVrSFxUkc1atu64aoCNaXh9fefQK6FO47nctRKEfvdci6m9j-afa5PsXl4qdvtssv6FPQkTO5xKQ)
+![Info quizzes screen](https://lh6.googleusercontent.com/7feF_MhJalNupTWrA7lbpYMx4vXucF3pfhKAsy7bc-2e5yt9KLEtD0LKus9OGDM_-J1NBU82MN_qc014aKz_oDAZ_VJr3yEbVtzJuJ4x-YBztMYBFJwlmFOpCHD78XqNgllIqtKxax69-IdgN7HoE1k)
 ## 10.3. Summary: 
 When user create a quiz, they can get quiz info or edit it.
 ## 10.4. Items description:
 * Item-1: Title Quizzes input field
-* Item-2: Time input filed
+* Item-2: Public share quizzes input filed
 * Item-3: Category input field
 * Item-4: Level input field
-* Item-5: End data datetime input field
-* Item-6: Thumbnail image filed
-* Item-7: Cancel button
-* Item-8: Save button
-
+* Item-5: Time duration input field
+* Item-6: End data datetime input field
+* Item-7: Thumbnail image filed
+* Item-8: Cancel button
+* Item-9: Save button
+* Item-10: Category select field
+* Item-11 Calender input filed
 ## 10.5. Operations:
-* When item-1 or item-3 is changed:
-  * The value must be not null
-* Users can change the value in item-2, item-4, item-5, item-6:
-  * The value in item-2 must be a number
+* Users can change the value in item-1, item-2, item-3, item-4, item-5, item-6 and item-7:
+  * Item-2 can turn on public share or turn off public share
+  * The value in item-5 must be a number
   * The value in item-6 must be datetime format 
-* If Item-7 is clicked, any modifications made to the input fields will be disregarded and will not be saved.
-* If Item-8 is clicked:
+  * When item-3 is clicked, item-10 will be shown. Users will choose category from item-10
+  * When item-6 is clicked, item-11 will be shown. Users will choose the date from item-11.
+* If Item-8 is clicked, any modifications made to the input fields will be disregarded and will not be saved.
+* If Item-9 is clicked:
   * If all cases are valid, new changes will be saved into the system.
-
 
 ***
 
@@ -411,26 +413,32 @@ When user create a quiz, they can get quiz info or edit it.
 ## 11.1. Term: 
 User logged in
 ## 11.2. Create question screen
-![Create question screen](https://lh5.googleusercontent.com/3h82TT1ZOr6M9dmKC6HX1xAvOJ1_yV-iTzs3m4fcrx-gpISy79rP8aFuDHsjT5uTIAd4Qa1dY6l_BGrUuBHi30rm2HXZg_HYtYf7bOdRVW23Sw3Bk61vuhPmz7Ik6G1_XDsHxsHr8BTpHZx2Ow_RJuM)
+![Create question screen](https://lh3.googleusercontent.com/JCSeOf_H7snvN599lsqLfydx9K5JTB57u806uKOZptwv0Jj51W12skxfPdiiRe8HydGJsanvKJwDu4coKHpNt__Ql2IU4BYHm2IwXSQc4bDMjh6yC9gQcAACsDpIxBcd6cxyKT_QFQNOc78buG1gOrE)
 ## 11.3. Summary: 
 User wants to create new questions for Quizzes
 ## 11.4. Items description:
-* Item-1: Change type question button 
-* Item-2: Change infor quizzes button
-* Item-3: Add media/audio input field
-* Item-4: Question input field
-* Item-5: Answers input filed
-* Item-6: Add new question button
-* Item-7: Save button
+* Item-1: Change infor quizzes button 
+* Item-2: Change type question button
+* Item-3: Exit button
+* Item-4: Save all button
+* Item-5: Question input field
+* Item-6: Insert media for question field
+* Item-7: Answers input filed
+* Item-8: Add new question button
+* Item-9: Delete question
+
 
 ## 11.5. Operations:
-* Clicking the item-1 allows users to modify the type of the question.
-* The item-2 enables user to update the information of the existing quizzes.
-* The item-3 allows user to incorporate additional multimedia elements or audio content to the question.
-* The item-4 is where user can enter or modify the text of a question.
-* The item-5 is designed for entering or editing the options for a question.
+* The item-1 enables user to update the information of the existing quizzes.
+* Clicking the item-2 allows users to modify the type of the question.
+* The item-3 allows user to exit the quiz.
+* The item-4 button commits any changes made, ensuring user’s updates are securely stored.
+* The item-5 is where user can enter or modify the text of a question.
+* The item-6 allows user to incorporate additional multimedia elements or audio content to the question.
+* The item-7 is designed for entering or editing the options for a question.
 * Clicking the item-6 button creates a new blank question field for user to fill in.
-* The item-7 button commits any changes made, ensuring user’s updates are securely stored.
+* The item-8 allows user create new question.
+* The item-9 allows user delete the question is chosen.
 
 
 ***
@@ -475,18 +483,19 @@ After user host game, system show screen of waiting game, which include other pl
 ## 14.1. Term: 
 User logged in
 ##  14.2. Playing game (user) screen
-![ Playing game (user) screen](https://lh5.googleusercontent.com/1T1VL3TWkFVzWfG8d_p7W6GrKyROZtFpXTL40q98agSyQUInptUeDQqqNHJ6jaAgsyZAogXh74iNicHylH3NgHVf4KwF8aXX90H7JTk22atgAupY53dBwbQCqlxViMndIAnHR1fLJ5JUba9HIX65FFM)
+![ Playing game (user) screen](https://lh6.googleusercontent.com/361Td60g5CN7L2sFoI4MshbpCDd4qhw3lBB69yA8qY6W0WICfDy_JJRs1WNl0tv_bus6WtwTOne6V7US0MdvOQ5lIgTdkUNjxXCEf_st5pPi46mfH5QgvAB2wJDP-W-xA9ZI6I-1echsTVqaUffmdKI)
 ## 14.3. Summary: 
 User joined game of another and play game
 ## 14.4. Items description:
-* Item-1: Process quiz (number of question alreadly done, number of question remaining)
-* Item-2: Timespan countdown
+* Item-1: Timespan countdown.
+* Item-2: Process quiz (number of question alreadly done, number of question remaining)
 * Item-3: Question data text field
 * Item-4: Answers data field
 
+
 ## 14.5. Operations:
-* The item-1 display informs you of the number of questions you've already completed and the number of questions remaining in the current quiz.
-* The item-2 shows the remaining time you have left to complete the quiz.
+* The item-1 shows the remaining time you have left to complete the quiz.
+* The item-2 display informs you of the number of questions you've already completed and the number of questions remaining in the current quiz.
 * The item-3 displays the current question you need to answer.
 * The item-4 shows the answer options for the current question.
 
@@ -497,7 +506,7 @@ User joined game of another and play game
 ## 15.1. Term: 
 User logged in
 ## 15.2. Playing game (host) screen
-![Playing game (host) screen](https://lh4.googleusercontent.com/hk0Ja0n8xJBweyXPl1vCbg1wwQ1IqtaxIy4lt2jx_wiabhXI-PkfTWN8dereTDnoaX23nFmvgctYAJKCYQbCURZwOhcMxiJAneAgNc_j3s-JiR4DhtUZ2aBp0c5-D0HDYlgT_d-XLP2geL0L6UY3JQY)
+![Playing game (host) screen](https://lh6.googleusercontent.com/P_ReZ-D-XtEHMqdZdBwOGuzjwq-EQ9EilbCsStEHSVC1PdC3bZAQXqWwt4vAhGQkJtEP2WHm1eAuHxbSDMfRw-_iDPCpCvTxctZ_tZk2RkpzFSQTMxRu0BLPxRbBXC2qMFPFAXXdJm1h7RPrOSARVuE)
 ## 15.3. Summary: 
 User host game and manage the game
 ## 15.4. Items description:
