@@ -7,7 +7,7 @@
 - [7. Resend verification token](#7-resend-verification-token)
 - [8. Forgot password](#8-forgot-password)
 - [9. Reset password](#9-reset-password)
-- [10. Oauth login](#210-oauth-login)
+- [10. Oauth login](#10-oauth-login)
 
 
 ## API Specification <!-- omit in toc -->
