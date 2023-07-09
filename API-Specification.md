@@ -445,3 +445,61 @@ Response codes:
 | 400         | Invalid token                          | Token is invalid                                                   |
 | 400         | Password do not match confirm password | Password and confirm password don't match                          |
 | 400         | Token expired     | Token is expired                                                   |
+
+### 2.10. Oauth login
+
+```
+POST /api/auth/oauth
+```
+
+Description: Login with Google, Facebook, Github account
+
+Request body : 
+```
+{
+    "authId": "hYntwulhEWcNvUtPgxqGv4mYyQ53",
+    "email": "dok2308@gmail.com",
+    "displayName": "Phạm Quốc Cường",
+    "avatar": "https://avatars.githubusercontent.com/u/44998768?v=4",
+    "loginFrom": "github.com"
+}
+```
+
+Request body constraints:
+
+| Field        | Type   | Constraints       |
+| ------------ | ------ | ----------------- |
+| authId       | string | Must be not empty |
+| email        | string | Must be not empty |
+| displayName  | string | Must be not empty |
+| avatar       | string | Must be not empty |
+| loginFrom    | string | Must be not empty |
+
+Optional query parameters: None
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "User logged in successfully",
+    "data": {
+        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImRvazIzMDhAZ21haWwuY29tIiwiaWQiOiJjbGp1c2k1OHkwMDAwazY5emt3Yndyazl5Iiwicm9sZSI6InVzZXIiLCJkaXNwbGF5TmFtZSI6IlBo4bqhbSBRdeG7kWMgQ8aw4budbmciLCJhdmF0YXIiOiJodHRwczovL2F2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3UvNDQ5OTg3Njg_dj00Iiwic3RhdHVzIjoxLCJpYXQiOjE2ODg5MDU5MzQsImV4cCI6MTY4ODkwNTk0NH0.Aq6JtCxAvyRF3BVThdtpdA7CUbCjmY_3yuzJFVpTpHI",
+        "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImRvazIzMDhAZ21haWwuY29tIiwiaWQiOiJjbGp1c2k1OHkwMDAwazY5emt3Yndyazl5Iiwicm9sZSI6InVzZXIiLCJkaXNwbGF5TmFtZSI6IlBo4bqhbSBRdeG7kWMgQ8aw4budbmciLCJhdmF0YXIiOiJodHRwczovL2F2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3UvNDQ5OTg3Njg_dj00Iiwic3RhdHVzIjoxLCJpYXQiOjE2ODg5MDU5MzQsImV4cCI6MTY4ODk5MjMzNH0.w0Gz9QEGz7VUxNtaGFCmnppN9TGpcGosRWxN0sgAfP8",
+        "user": {
+            "id": "cljusi58y0000k69zkwbwrk9y",
+            "email": "dok2308@gmail.com",
+            "displayName": "Phạm Quốc Cường",
+            "avatar": "https://avatars.githubusercontent.com/u/44998768?v=4",
+            "role": "user",
+            "status": 1
+        }
+    }
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | User logged in successfully | Login successfully         |
+| 400         | Validation failed           | Validate request body with constraints and throw errors if any |
