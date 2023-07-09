@@ -160,6 +160,7 @@ Response codes:
 | ----------- | --------------------------- | -------------------------- |
 | 200         | User retrieved successfully | Get user info successfully |
 | 401         | Unauthorized                | Access token is expired    |
+| 401         | Unauthorized                | invalid Token is sent           |
 | 401         | Unauthorized                | No token is sent           |
 
 ### 4. Refresh token
