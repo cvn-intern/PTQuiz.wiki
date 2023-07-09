@@ -7,6 +7,8 @@
 - [7. Resend verification token](#7-resend-verification-token)
 - [8. Forgot password](#8-forgot-password)
 - [9. Reset password](#9-reset-password)
+- [10. Oauth login](#210-oauth-login)
+
 
 ## API Specification <!-- omit in toc -->
 [Postman API documentation](https://documenter.getpostman.com/view/19212893/2s93zFYf5W)
@@ -446,7 +448,7 @@ Response codes:
 | 400         | Password do not match confirm password | Password and confirm password don't match                          |
 | 400         | Token expired     | Token is expired                                                   |
 
-### 2.10. Oauth login
+### 10. Oauth login
 
 ```
 POST /api/auth/oauth
