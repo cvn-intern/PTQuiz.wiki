@@ -243,7 +243,7 @@ Response codes:
 | Status Code | Message                      | Description             |
 | ----------- | ---------------------------- | ----------------------- |
 | 200         | User logged out successfully | Logout successfully     |
-| 401         | Unauthorized                 | Access token is expired |
+| 400         | Token is expired                 | Access token is expired |
 | 401         | Unauthorized                 | No token is sent        |
 
 ### 6. Confirm email
