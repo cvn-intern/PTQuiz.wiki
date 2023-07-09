@@ -298,6 +298,7 @@ Response codes:
 | 200         | Verify account    | Verify account successfully                                        |
 | 400         | Validation failed | Validate request body with constraints and throw errors if any |
 | 400         | Invalid token     | Token is invalid                                                   |
+| 400         | Token expired     | Token is expired                                                   |
 
 ### 7. Resend verification token
 
@@ -442,3 +443,4 @@ Response codes:
 | 400         | Validation failed                      | Validate request body with constraints and throw errors if any |
 | 400         | Invalid token                          | Token is invalid                                                   |
 | 400         | Password do not match confirm password | Password and confirm password don't match                          |
+| 400         | Token expired     | Token is expired                                                   |
