@@ -159,7 +159,7 @@ Response codes:
 | Status Code | Message                     | Description                |
 | ----------- | --------------------------- | -------------------------- |
 | 200         | User retrieved successfully | Get user info successfully |
-| 400         | Token is expired                | Access token is expired    |
+| 401         | Unauthorized                | Access token is expired    |
 | 401         | Unauthorized                | No token is sent           |
 
 ### 4. Refresh token
