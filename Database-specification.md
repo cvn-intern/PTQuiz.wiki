@@ -27,7 +27,7 @@ CREATE TABLE `users` (
     `avatar` TEXT NOT NULL,
     `isLogin` BOOLEAN NOT NULL,
     `role` VARCHAR(191) NOT NULL,
-    `status` INTEGER NOT NULL DEFAULT 1,
+    `status` INTEGER NOT NULL DEFAULT 0,
     `authId` VARCHAR(191) NULL,
     `loginFrom` VARCHAR(191) NULL,
     `token` TEXT NULL,
