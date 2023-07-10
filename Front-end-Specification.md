@@ -59,17 +59,16 @@ User want to have account and  use functions in PTQuizz
 ## 2.4. Item description
 * Item-1: Username input
 * Item-2: Email input
-* Item-3: PIN input
-* Item-4: Password Input 
-* Item-5: Confirm password Input
-* Item-6: Sign Up button
-* Item-7: Login
+* Item-3: Password Input 
+* Item-4: Confirm password Input
+* Item-5: Sign Up button
+* Item-6: Login
 ## 2.5. Operation
 * If user doesn’t have account:
   * User input username into Item-1
   * User input Email into Item-2
-  * User input Password into Item-4
-  * User input Confirm Password into item-5
+  * User input Password into Item-3
+  * User input Confirm Password into item-4
 * User click Item-6 to register account
 * If user have account:
   * User click Item-6
@@ -114,21 +113,20 @@ User logged in
 When users created an account, they can change their password and PIN for reset the password.
 ## 4.4. Items description:
 * Item-1: Change password button
-* Item-2: PIN field
-* Item-3: Old password field
-* Item-4: New password field
-* Item-5: Confirm new password field
-* Item-6: Save changes button
-* Item-7: Cancel button
+* Item-2: Old password field
+* Item-3: New password field
+* Item-4: Confirm new password field
+* Item-5: Save changes button
+* Item-6: Cancel button
 ## 4.5. Operations:
-* When on the Change password page, users have the ability to alter their PIN by entering new values in the item-2. PIN will be used for resetting the password when the user forgot the password.
-* If item-3, item-4 or item-5 are changed:
-  * If any of Item-3, Item-4, or Item-5 fields are left blank, an error message will be displayed indicating that these fields cannot be left empty.
-  * If the entered item-4 and item-5 are not the same, an error message "New password and confirm new password must be the same!" will be shown.
-* If Item-6 is clicked:
-  * If new value in item-3 doesn’t match with the old password which is stored in the database, an error message “Old password is wrong” will be shown.
+
+* If item-2, item-3 or item-4 are changed:
+  * If any of Item-2, Item-3, or Item-4 fields are left blank, an error message will be displayed indicating that these fields cannot be left empty.
+  * If the entered item-3 and item-4 are not the same, an error message "New password and confirm new password must be the same!" will be shown.
+* If Item-5 is clicked:
+  * If new value in item-2 doesn’t match with the old password which is stored in the database, an error message “Old password is wrong” will be shown.
   * If all cases are valid, new changes will be saved into the system.
-* If Item-7 is clicked, any modifications made to the input fields will be disregarded and will not be saved.
+* If Item-6 is clicked, any modifications made to the input fields will be disregarded and will not be saved.
 
 
 ***
