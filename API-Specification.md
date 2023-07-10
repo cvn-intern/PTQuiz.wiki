@@ -48,7 +48,7 @@ Response body:
 ```
 {
     "statusCode": 201,
-    "message": "Registered successfully, please check  verification link in your email",
+    "message": "Registered successfully, please check verification link in your email",
     "data": null
 }
 ```
