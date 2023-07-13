@@ -8,6 +8,8 @@
 - [8. Forgot password](#8-forgot-password)
 - [9. Reset password](#9-reset-password)
 - [10. Oauth login](#10-oauth-login)
+- [11. Edit profile](#11-edit-profile)
+- [12. Change password](#12-change-password)
 
 
 ## API Specification <!-- omit in toc -->
@@ -505,3 +507,102 @@ Response codes:
 | ----------- | --------------------------- | -------------------------- |
 | 200         | User logged in successfully | Login successfully         |
 | 400         | Validation failed           | Validate request body with constraints and throw errors if any |
+
+### 11. Edit profile
+
+```
+POST /api/users/edit-profile
+```
+
+Description: Edit user profile
+
+Request body (Form-data): 
+| Key | Value|
+| ------------ | ------ |
+| displayName       | string |
+| avatar        | file |
+
+Request body constraints:
+
+| Field        | Type   | Constraints       |
+| ------------ | ------ | ----------------- |
+| displayName  | string | Must be not empty |
+| avatar       | file | File size must be smaller than 5MB |
+
+Optional query parameters: None
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "Edit profile successfully",
+    "data": {
+        "user": {
+            "id": "cljusi58y0000k69zkwbwrk9y",
+            "email": "dok2308@gmail.com",
+            "displayName": "Phạm Quốc Cường",
+            "avatar": "https://avatars.githubusercontent.com/u/44998768?v=4",
+            "role": "user",
+            "status": 1
+        }
+    }
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Edit profile successfully | Edit profile successfully         |
+| 400         | Validation failed           | Validate request body with constraints and throw errors if any |
+| 400         | File size too large           | File size must be smaller than 5MB |
+| 400         | File type not allowed           | File type must be jpg, jpeg, png |
+| 400 | Display name cannot be empty | Display name cannot be empty |
+
+### 12. Change password
+
+
+```
+POST /api/auth/change-password
+```
+
+Description: Change password of user
+
+Request body:
+
+```
+{
+    "oldPassword": "12345678",
+    "newPassword":"12345789",
+    "confirmPassword":"123456789"
+}
+```
+
+
+Request body constraints:
+
+| Field        | Type   | Constraints       |
+| ------------ | ------ | ----------------- |
+| oldPassword  | string | Must be not empty |
+| newPassword  | string | Must be not empty |
+| confirmPassword  | string | Must be not empty |
+
+Optional query parameters: None
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "Password changed successfully"
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Password changed successfully | Password changed successfully         |
+| 400         | Validation failed           | Validate request body with constraints and throw errors if any |
+| 400         | Old password is incorrect           | Old password is incorrect |
+| 400         | New password and confirm password are not the same           | New password and confirm password are not the same |
+| 400         | Old password, new password or confirm password cannot be empty           | Old password, new password or confirm password cannot be empty |
