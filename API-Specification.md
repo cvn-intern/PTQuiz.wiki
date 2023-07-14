@@ -11,6 +11,8 @@
 - [11. Edit profile](#11-edit-profile)
 - [12. Change password](#12-change-password)
 - [13. Get all quizzes](#13-get-all-quizzes)
+- [14. Discovery](#14-discovery)
+- [15. Get information of Quizzes](#15-get-information-of-quizzes)
 
 
 ## API Specification <!-- omit in toc -->
@@ -617,7 +619,7 @@ Headers :
 ```
 Authorization: Bearer token
 ```
-Description: Get all quizzes
+Description: Get all quizzes of user
 
 Optional query parameters: None
 
@@ -674,3 +676,115 @@ Response codes:
 | 200         | Get Quizzes successfully | Get Quizzes successfully         |
 | 401         | Unauthorized           | Unauthorized |
 | 500         | Internal server error           | Internal server error |
+
+
+### 14. Discovery
+
+
+```
+GET /api/quizzes/discovery
+```
+
+Description: Get all Quizzes of Categories
+
+Request body: None
+
+
+Optional query parameters: None
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "Get discovery successfully"
+    "data": [
+        {
+            "category": "Math",
+            "quizzes": [
+                {
+                    "user": {
+                        "displayName": "Ngo Gia Phong"
+                    },
+                    "title": "TFT Hero",
+                    "description": "TFT Hero test",
+                    "image": "https://img.freepik.com/premium-vector/math-icon-with-formular-tools_1639-26099.jpg"
+                },
+                {
+                    "user": {
+                        "displayName": "Ha Viet Duc"
+                    },
+                    "title": "20 super hard Math question",
+                    "description": "20 super hard Math question with increasing difficulty",
+                    "image": "https://img.freepik.com/premium-vector/math-icon-with-formular-tools_1639-26099.jpg"
+                }
+            ]
+        },
+        {
+            "category": "Science",
+            "quizzes": [
+                {
+                    "user": {
+                        "displayName": "Ha Viet Duc"
+                    },
+                    "title": "Eye Spy Adventures",
+                    "description": "How good is your eye? Play these kahoots to find out how well you can remember your Disney and Pixar characters and scenes. Are you ready for the challenge? ",
+                    "image": "https://upload.wikimedia.org/wikipedia/en/f/f7/Spies_in_Disguise_Final_Poster.jpeg"
+                }
+            ]
+        }
+    ]
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Get discovery successfully | Get discovery successfully successfully         |
+| 500         | Internal Server Error     | An unexpected error occurred.|
+
+
+
+### 15. Get information of Quizzes
+
+
+```
+GET /api/quizzes/info
+```
+
+Description: Get information of Quizzes
+
+Request body: None
+
+
+Optional query parameters: 
+```
+{
+    quizzesId: clk0rluig0002j37o6cgx20ne
+}
+```
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "Get info Quizzes successfully",
+    "data": {
+        "user": {
+            "displayName": "Ha Viet Duc"
+        },
+        "title": "20 super hard Math questions",
+        "description": "20 super hard Math questions with increasing difficulty",
+        "image": "https://img.freepik.com/premium-vector/math-icon-with-formular-tools_1639-26099.jpg"
+    }
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Get info Quizzes successfully | Get info Quizzes successfully |
+| 404         | Quiz not found              | The requested quiz was not found.|
+| 500         | Internal Server Error     | An unexpected error occurred.|
+
