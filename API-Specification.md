@@ -10,6 +10,7 @@
 - [10. Oauth login](#10-oauth-login)
 - [11. Edit profile](#11-edit-profile)
 - [12. Change password](#12-change-password)
+- [13. Get all quizzes](#13-get-all-quizzes)
 
 
 ## API Specification <!-- omit in toc -->
@@ -606,3 +607,70 @@ Response codes:
 | 400         | Old password is incorrect           | Old password is incorrect |
 | 400         | New password and confirm password are not the same           | New password and confirm password are not the same |
 | 400         | Old password, new password or confirm password cannot be empty           | Old password, new password or confirm password cannot be empty |
+
+### 13. Get all quizzes
+
+```
+GET /api/quizzes/get-all
+```
+Headers : 
+```
+Authorization: Bearer token
+```
+Description: Get all quizzes
+
+Optional query parameters: None
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "Get Quizzes successfully",
+    "data": [
+        {
+            "user": {
+                "displayName": "Ngo Gia Phong"
+            },
+            "title": "TFT Hero",
+            "description": "TFT Hero test",
+            "image": "https://img.freepik.com/premium-vector/math-icon-with-formular-tools_1639-26099.jpg",
+            "numberQuestions": 5
+        },
+        {
+            "user": {
+                "displayName": "Ngo Gia Phong"
+            },
+            "title": "Flower Recognition",
+            "description": "Flower Recognition",
+            "image": "https://upload.wikimedia.org/wikipedia/en/f/f7/Spies_in_Disguise_Final_Poster.jpeg",
+            "numberQuestions": 2
+        },
+        {
+            "user": {
+                "displayName": "Ngo Gia Phong"
+            },
+            "title": "PPL Control Abstraction",
+            "description": "PPL Control Abstraction",
+            "image": "https://groupgames101.com/wp-content/uploads/2022/06/Summer-trivia-quesitons.jpg",
+            "numberQuestions": 2
+        },
+        {
+            "user": {
+                "displayName": "Ngo Gia Phong"
+            },
+            "title": "ANTLR4 knowledge",
+            "description": "ANTLR4 knowledge",
+            "image": "https://images-cdn.kahoot.it/f138e705-1ddb-4eec-aa0b-609ce51193f8?auto=webp&width=800",
+            "numberQuestions": 2
+        }
+    ]
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Get Quizzes successfully | Get Quizzes successfully         |
+| 401         | Unauthorized           | Unauthorized |
+| 500         | Internal server error           | Internal server error |
