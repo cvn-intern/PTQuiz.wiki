@@ -1062,7 +1062,7 @@ Response codes:
 
 
 ```
-GET /api/playgame/play
+POST /api/playgame/play
 ```
 
 Description: Play game
@@ -1110,7 +1110,7 @@ Response codes:
 
 
 ```
-GET /api/playgame/answer
+POST /api/playgame/answer
 ```
 
 Description: Answer question when play game
