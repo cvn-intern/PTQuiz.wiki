@@ -13,6 +13,12 @@
 - [13. Get all quizzes](#13-get-all-quizzes)
 - [14. Discovery](#14-discovery)
 - [15. Get information of Quizzes](#15-get-information-of-quizzes)
+- [16. Filter category](#16-filter-category)
+- [17. Get all question of Quiz](#17-get-all-question-of-quiz)
+- [18. Get question](#18-get-question)
+- [19. Get quiz to play game](#19-get-quiz-to-play-game)
+- [20. Play game](#20-play-game)
+- [21. Answer question](#21-answer-question)
 
 
 ## API Specification <!-- omit in toc -->
@@ -786,5 +792,359 @@ Response codes:
 | ----------- | --------------------------- | -------------------------- |
 | 200         | Get info Quizzes successfully | Get info Quizzes successfully |
 | 404         | Quiz not found              | The requested quiz was not found.|
+| 500         | Internal Server Error     | An unexpected error occurred.|
+
+### 16. Filter category
+
+
+```
+GET /api/quizzes/filter
+```
+
+Description: Get Quizzes of category
+
+Request body: None
+
+
+Optional query parameters: 
+```
+{
+    category: Math
+}
+```
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "Filter successfully",
+    "data": [
+        {
+            "user": {
+                "displayName": "Ha Duc"
+            },
+            "id": "clk6mg8s40000j3ngpf4b1qu6",
+            "title": "20 super hard Math question",
+            "description": "20 super hard Math question with increasing difficulty",
+            "image": "https://img.freepik.com/premium-vector/math-icon-with-formular-tools_1639-26099.jpg",
+            "difficultyLevel": 1,
+            "numberQuestions": 10
+        },
+        {
+            "user": {
+                "displayName": "Ha Duc"
+            },
+            "id": "clk6mnb5x0001j3ngvzgfwtqc",
+            "title": "TFT Hero",
+            "description": "TFT Hero test",
+            "image": "https://play-lh.googleusercontent.com/X_QUs14bmj6gTofDhV0SACzXxD88AOWIAMLTexXiOIEcL3DT1Bk_Wb_q2qnlrCfbmXBO",
+            "difficultyLevel": 0,
+            "numberQuestions": 10
+        }
+    ]
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Filter successfully | Filter successfully |
+| 404         | Not Found Category             | The requested was not found Category|
+| 500         | Internal Server Error     | An unexpected error occurred.|
+
+### 17. Get all question of Quiz
+
+
+```
+GET /api/quizzes/getAllQuestions
+```
+
+Description: Get all question of Quiz
+
+Request body: None
+
+
+Optional query parameters: 
+```
+{
+    quizId: clk6mg8s40000j3ngpf4b1qu6
+}
+```
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "Get all questions successfully",
+    "data": [
+        {
+            "id": "clk6mqnhv0007j3ngmyqglehy",
+            "userId": "clk6m84z50000j3osf8z67cwc",
+            "categoryId": "clk6mopdw0005j3ngsixir2g2",
+            "title": "Question 1",
+            "options": [
+                "a. answer1",
+                "b. answer2",
+                "c. answer3",
+                "d. answer4"
+            ],
+            "answers": [
+                "a. answer1"
+            ],
+            "image": null,
+            "type": 0,
+            "createdAt": "2023-07-17T08:54:44.851Z",
+            "updatedAt": "2023-07-18T08:53:16.054Z"
+        },
+        {
+            "id": "clk6ylcsj0000xaz4jnwla3ur",
+            "userId": "clk6m84z50000j3osf8z67cwc",
+            "categoryId": "clk6mopdw0005j3ngsixir2g2",
+            "title": "1+2=",
+            "options": [
+                "a. 1",
+                "b. 2",
+                "c. 3",
+                "d. 4"
+            ],
+            "answers": [
+                "c. 3"
+            ],
+            "image": null,
+            "type": 0,
+            "createdAt": "2023-07-17T14:26:33.090Z",
+            "updatedAt": "2023-07-18T09:05:48.082Z"
+        }
+    ]
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Get all questions successfully | Get all questions successfully |
+| 400        | Quizzes is not shared         | Quizzes is not shared|
+| 400         | Quiz error    | Quiz error.|
+| 500         | Internal Server Error     | An unexpected error occurred.|
+
+### 18. Get question
+
+
+```
+GET /api/question/get
+```
+
+Description: Get info of question
+
+Request body: None
+
+
+Optional query parameters: 
+```
+{
+    questionId: clk6mqnhv0007j3ngmyqglehy
+}
+```
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "Get Question successfully",
+    "data": {
+        "id": "clk6mqnhv0007j3ngmyqglehy",
+        "userId": "clk6m84z50000j3osf8z67cwc",
+        "categoryId": "clk6mopdw0005j3ngsixir2g2",
+        "title": "Question 1",
+        "options": [
+            "a. answer1",
+            "b. answer2",
+            "c. answer3",
+            "d. answer4"
+        ],
+        "answers": [
+            "a. answer1"
+        ],
+        "image": null,
+        "type": 0,
+        "createdAt": "2023-07-17T08:54:44.851Z",
+        "updatedAt": "2023-07-18T08:53:16.054Z"
+    }
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Get Question successfully | Get Question successfully |
+| 400        | Error question        | Error question|
+| 500         | Internal Server Error     | An unexpected error occurred.|
+
+### 19. Get quiz to play game
+
+
+```
+GET /api/playgame/getQuiz
+```
+
+Description: Get quiz to play game
+
+Request body: None
+
+
+Optional query parameters: 
+```
+{
+    quizId: clk6mg8s40000j3ngpf4b1qu6
+}
+```
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "Get quiz to play game successfully",
+    "data": [
+        {
+            "id": "clk6mqnhv0007j3ngmyqglehy",
+            "userId": "clk6m84z50000j3osf8z67cwc",
+            "categoryId": "clk6mopdw0005j3ngsixir2g2",
+            "title": "Question 1",
+            "options": [
+                "a. answer1",
+                "b. answer2",
+                "c. answer3",
+                "d. answer4"
+            ],
+            "answers": [
+                "a. answer1"
+            ],
+            "image": null,
+            "type": 0,
+            "createdAt": "2023-07-17T08:54:44.851Z",
+            "updatedAt": "2023-07-18T08:53:16.054Z"
+        },
+        {
+            "id": "clk6ylcsj0000xaz4jnwla3ur",
+            "userId": "clk6m84z50000j3osf8z67cwc",
+            "categoryId": "clk6mopdw0005j3ngsixir2g2",
+            "title": "1+2=",
+            "options": [
+                "a. 1",
+                "b. 2",
+                "c. 3",
+                "d. 4"
+            ],
+            "answers": [
+                "c. 3"
+            ],
+            "image": null,
+            "type": 0,
+            "createdAt": "2023-07-17T14:26:33.090Z",
+            "updatedAt": "2023-07-18T09:05:48.082Z"
+        }
+    ]
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Get quiz to play game successfully | Get quiz to play game successfully |
+| 404        | Not found quiz        | Not found quiz|
+| 500         | Internal Server Error     | An unexpected error occurred.|
+
+### 20. Play game
+
+
+```
+GET /api/playgame/play
+```
+
+Description: Play game
+
+Request body: None
+
+
+Optional query parameters: 
+```
+{
+    quizId: clk6mg8s40000j3ngpf4b1qu6
+}
+```
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "Play successfully",
+    "data": {
+        "id": "clk7xg4ii0001j3ho34cqb0w2",
+        "userId": "clk6m84z50000j3osf8z67cwc",
+        "quizId": "clk6mg8s40000j3ngpf4b1qu6",
+        "questions": 10,
+        "correct": 0,
+        "totalAttempt": 0,
+        "point": 0,
+        "startedAt": "2023-07-18T06:42:15.642Z",
+        "completedAt": null,
+        "createdAt": "2023-07-18T06:42:15.642Z",
+        "updatedAt": "2023-07-18T06:42:15.642Z"
+    }
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Play successfully | Play game successfully |
+| 400        | Can not play game       | Can not play game|
+| 500         | Internal Server Error     | An unexpected error occurred.|
+
+### 21. Answer question
+
+
+```
+GET /api/playgame/answer
+```
+
+Description: Answer question when play game
+
+Request body:
+```
+{
+    "idQuestion": "clk6ylcsj0000xaz4jnwla3ur",
+    "answerOfUser": ["c. 3"]
+}
+```
+
+
+Optional query parameters: 
+```
+{
+    participantId: clk7xg4ii0001j3ho34cqb0w2
+}
+```
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "Answer successfully",
+    "data": true
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Answer successfully | Answer successfully |
+| 400        | Can't answer       | Can't answer|
 | 500         | Internal Server Error     | An unexpected error occurred.|
 
