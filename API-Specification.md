@@ -1221,7 +1221,7 @@ Response codes:
 | 400        | Can not Submit       | Can not Submit|
 | 500         | Internal Server Error     | An unexpected error occurred.|
 
-### 22. End game
+### 22. End game after play game
 
 
 ```
@@ -1285,5 +1285,5 @@ Response codes:
 | Status Code | Message                     | Description                |
 | ----------- | --------------------------- | -------------------------- |
 | 200         | End game successfully | Get result game successfully |
-| 404        | Not found result game        | Not found result game|
+| 400        | Not found result game        | Not found result game|
 | 500         | Internal Server Error     | An unexpected error occurred.|
