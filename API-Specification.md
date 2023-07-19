@@ -18,7 +18,7 @@
 - [18. Get question](#18-get-question)
 - [19. Get quiz to play game](#19-get-quiz-to-play-game)
 - [20. Play game](#20-play-game)
-- [21. Answer question](#21-answer-question)
+- [21. Submit quiz after play game](#21-submit-quiz-after-play-game)
 
 
 ## API Specification <!-- omit in toc -->
@@ -619,7 +619,7 @@ Response codes:
 ### 13. Get all quizzes
 
 ```
-GET /api/quizzes/get-all
+GET /api/quizzes/all-quizzes
 ```
 Headers : 
 ```
@@ -857,7 +857,7 @@ Response codes:
 
 
 ```
-GET /api/quizzes/getAllQuestions
+GET /api/quizzes/all-questions
 ```
 
 Description: Get all question of Quiz
@@ -987,7 +987,7 @@ Response codes:
 
 
 ```
-GET /api/playgame/getQuiz
+GET /api/play-game/quiz
 ```
 
 Description: Get quiz to play game
@@ -1062,7 +1062,7 @@ Response codes:
 
 
 ```
-POST /api/playgame/play
+POST /api/play-game/play
 ```
 
 Description: Play game
@@ -1106,20 +1106,19 @@ Response codes:
 | 400        | Can not play game       | Can not play game|
 | 500         | Internal Server Error     | An unexpected error occurred.|
 
-### 21. Answer question
+### 21. Submit quiz after play game
 
 
 ```
-POST /api/playgame/answer
+POST /api/play-game/submit-quiz
 ```
 
-Description: Answer question when play game
+Description: Submit quiz after play game
 
 Request body:
 ```
 {
-    "idQuestion": "clk6ylcsj0000xaz4jnwla3ur",
-    "answerOfUser": ["c. 3"]
+    "participant": ""
 }
 ```
 
@@ -1144,7 +1143,7 @@ Response codes:
 
 | Status Code | Message                     | Description                |
 | ----------- | --------------------------- | -------------------------- |
-| 200         | Answer successfully | Answer successfully |
-| 400        | Can't answer       | Can't answer|
+| 200         | Submit successfully | Submit successfully |
+| 400        | Can't Submit       | Can't Submit|
 | 500         | Internal Server Error     | An unexpected error occurred.|
 
