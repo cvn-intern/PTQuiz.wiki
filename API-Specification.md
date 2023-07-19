@@ -1110,7 +1110,7 @@ Response codes:
 
 
 ```
-POST /api/play-game/submit-quiz
+POST /api/play-game/submit
 ```
 
 Description: Submit quiz after play game
@@ -1118,24 +1118,40 @@ Description: Submit quiz after play game
 Request body:
 ```
 {
-    "participant": ""
+    "participantId": "clk9tkf970001xag44kxndrdr",
+    "answerOfUser":[
+        {
+            "questionId": "clk6mqnhv0007j3ngmyqglehy",
+            "givenAnswers": "hi em iu"
+        },
+        {
+            "questionId": "clk6ylcsj0000xaz4jnwla3ur",
+            "givenAnswers": "false,false,true,false"
+        },
+        {
+            "questionId": "clk91a3dv0000j3o8p86va5dg",
+            "givenAnswers": "false,false,true,false"
+        },
+        {
+            "questionId": "clk91a3dy0001j3o8k4mjr15s",
+            "givenAnswers": "false,true,false,false"
+        },
+        {
+            "questionId": "clk91a3e00002j3o8kxef2oxt",
+            "givenAnswers": "false,true,false,false"
+        }
+    ]
 }
 ```
 
 
-Optional query parameters: 
-```
-{
-    participantId: clk7xg4ii0001j3ho34cqb0w2
-}
-```
+Optional query parameters: None
 
 Response body :
 ```
 {
     "statusCode": 200,
-    "message": "Answer successfully",
-    "data": true
+    "message": "Submitsuccessfully",
 }
 ```
 
@@ -1144,6 +1160,6 @@ Response codes:
 | Status Code | Message                     | Description                |
 | ----------- | --------------------------- | -------------------------- |
 | 200         | Submit successfully | Submit successfully |
-| 400        | Can't Submit       | Can't Submit|
+| 400        | Can not Submit       | Can not Submit|
 | 500         | Internal Server Error     | An unexpected error occurred.|
 
