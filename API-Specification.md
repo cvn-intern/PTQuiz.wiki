@@ -19,6 +19,7 @@
 - [19. Get quiz to play game](#19-get-quiz-to-play-game)
 - [20. Play game](#20-play-game)
 - [21. Submit quiz after play game](#21-submit-quiz-after-play-game)
+- [22. End game after play game](#22-end-game-after-play-game)
 
 
 ## API Specification <!-- omit in toc -->
@@ -1163,3 +1164,126 @@ Response codes:
 | 400        | Can not Submit       | Can not Submit|
 | 500         | Internal Server Error     | An unexpected error occurred.|
 
+### 21. Submit quiz after play game
+
+
+```
+POST /api/play-game/submit
+```
+
+Description: Submit quiz after play game
+
+Request body:
+```
+{
+    "participantId": "clk9tkf970001xag44kxndrdr",
+    "answerOfUser":[
+        {
+            "questionId": "clk6mqnhv0007j3ngmyqglehy",
+            "givenAnswers": "hi em iu"
+        },
+        {
+            "questionId": "clk6ylcsj0000xaz4jnwla3ur",
+            "givenAnswers": "false,false,true,false"
+        },
+        {
+            "questionId": "clk91a3dv0000j3o8p86va5dg",
+            "givenAnswers": "false,false,true,false"
+        },
+        {
+            "questionId": "clk91a3dy0001j3o8k4mjr15s",
+            "givenAnswers": "false,true,false,false"
+        },
+        {
+            "questionId": "clk91a3e00002j3o8kxef2oxt",
+            "givenAnswers": "false,true,false,false"
+        }
+    ]
+}
+```
+
+
+Optional query parameters: None
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "Submitsuccessfully",
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Submit successfully | Submit successfully |
+| 400        | Can not Submit       | Can not Submit|
+| 500         | Internal Server Error     | An unexpected error occurred.|
+
+### 22. End game
+
+
+```
+GET /api/play-game/end-game
+```
+
+Description: Get result game 
+
+
+Request body: None
+
+
+Optional query parameters: 
+```
+{
+    quizId: clk6mg8s40000j3ngpf4b1qu6,
+    isSingleMode : true
+}
+```
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "End game successfully",
+    "data": [
+        {
+            "id": "clk9tkf970001xag44kxndrdr",
+            "userId": "clk6m84z50000j3osf8z67cwc",
+            "quizId": "clk6mg8s40000j3ngpf4b1qu6",
+            "questions": 10,
+            "correct": 2,
+            "totalAttempt": 0,
+            "point": 10,
+            "startedAt": "2023-07-19T14:29:10.065Z",
+            "completedAt": "2023-07-19T14:29:35.560Z",
+            "isSingleMode": true,
+            "createdAt": "2023-07-19T14:29:10.075Z",
+            "updatedAt": "2023-07-19T14:29:35.570Z"
+        },
+        {
+            "id": "clk9rxjdf0001xatcl34j0lwi",
+            "userId": "clk6m84z50000j3osf8z67cwc",
+            "quizId": "clk6mg8s40000j3ngpf4b1qu6",
+            "questions": 10,
+            "correct": 3,
+            "totalAttempt": 0,
+            "point": 15,
+            "startedAt": "2023-07-19T13:43:22.691Z",
+            "completedAt": "2023-07-19T14:25:46.804Z",
+            "isSingleMode": true,
+            "createdAt": "2023-07-19T13:43:22.703Z",
+            "updatedAt": "2023-07-19T14:25:46.809Z"
+        }
+    ]
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | End game successfully | Get result game successfully |
+| 404        | Not found result game        | Not found result game|
+| 500         | Internal Server Error     | An unexpected error occurred.|
