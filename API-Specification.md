@@ -1065,7 +1065,7 @@ Response codes:
 POST /api/play-game/play
 ```
 
-Description: Play game
+Description: When user press Play game button, post API and response object have id of participant
 
 Request body: None
 
