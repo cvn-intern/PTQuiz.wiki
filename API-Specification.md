@@ -1237,8 +1237,7 @@ Request body: None
 Optional query parameters: 
 ```
 {
-    quizId: clk6mg8s40000j3ngpf4b1qu6,
-    isSingleMode : true
+    quizId: clk6mg8s40000j3ngpf4b1qu6
 }
 ```
 
