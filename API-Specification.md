@@ -861,7 +861,7 @@ Response codes:
 GET /api/quizzes/all-questions
 ```
 
-Description: Get all question of Quiz
+Description: Get all question of Quiz, this quiz is owned by user
 
 Request body: None
 
@@ -991,7 +991,7 @@ Response codes:
 GET /api/play-game/quiz
 ```
 
-Description: Get quiz to play game
+Description: Get quiz to play game. Return id of quiz
 
 Request body: None
 
@@ -1066,7 +1066,7 @@ Response codes:
 POST /api/play-game/play
 ```
 
-Description: When user press Play game button, post API and response object have id of participant
+Description: When user presses Play game button, post API and response object have id of participant
 
 Request body: None
 
@@ -1107,14 +1107,14 @@ Response codes:
 | 400        | Can not play game       | Can not play game|
 | 500         | Internal Server Error     | An unexpected error occurred.|
 
-### 21. Submit quiz after play game
+### 21. Submit quiz after playing game
 
 
 ```
 POST /api/play-game/submit
 ```
 
-Description: Submit quiz after play game
+Description: Submit quiz after playing game.Body include participantId and list of answerOfUser.
 
 Request body:
 ```
@@ -1152,7 +1152,7 @@ Response body :
 ```
 {
     "statusCode": 200,
-    "message": "Submitsuccessfully",
+    "message": "Submit successfully",
 }
 ```
 
@@ -1172,7 +1172,7 @@ Response codes:
 GET /api/play-game/end-game
 ```
 
-Description: Get result game 
+Description: Get result game after user completed game. Return result of this game
 
 
 Request body: None
@@ -1219,7 +1219,7 @@ Response body :
             "isSingleMode": true,
             "createdAt": "2023-07-19T13:43:22.703Z",
             "updatedAt": "2023-07-19T14:25:46.809Z",
-            "passed": flase
+            "passed": false
 
         }
     ]
