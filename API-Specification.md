@@ -1178,7 +1178,7 @@ Description: Get result game
 Request body: None
 
 
-Optional query parameters: 
+Query parameters: 
 ```
 {
     quizId: clk6mg8s40000j3ngpf4b1qu6
@@ -1203,7 +1203,8 @@ Response body :
             "completedAt": "2023-07-19T14:29:35.560Z",
             "isSingleMode": true,
             "createdAt": "2023-07-19T14:29:10.075Z",
-            "updatedAt": "2023-07-19T14:29:35.570Z"
+            "updatedAt": "2023-07-19T14:29:35.570Z",
+            "passed": true
         },
         {
             "id": "clk9rxjdf0001xatcl34j0lwi",
@@ -1217,7 +1218,9 @@ Response body :
             "completedAt": "2023-07-19T14:25:46.804Z",
             "isSingleMode": true,
             "createdAt": "2023-07-19T13:43:22.703Z",
-            "updatedAt": "2023-07-19T14:25:46.809Z"
+            "updatedAt": "2023-07-19T14:25:46.809Z",
+            "passed": flase
+
         }
     ]
 }
