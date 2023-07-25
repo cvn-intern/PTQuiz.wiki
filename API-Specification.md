@@ -1123,24 +1123,16 @@ Request body:
     "answerOfUser":[
         {
             "questionId": "clk6mqnhv0007j3ngmyqglehy",
-            "givenAnswers": "hi em iu"
+            "givenAnswers": [false,false,false,false],
+            "writenAnswer": "hi em"
+
         },
         {
             "questionId": "clk6ylcsj0000xaz4jnwla3ur",
-            "givenAnswers": "false,false,true,false"
+            "givenAnswers": [false,false,true,false],
+            "writenAnswer": ""
         },
-        {
-            "questionId": "clk91a3dv0000j3o8p86va5dg",
-            "givenAnswers": "false,false,true,false"
-        },
-        {
-            "questionId": "clk91a3dy0001j3o8k4mjr15s",
-            "givenAnswers": "false,true,false,false"
-        },
-        {
-            "questionId": "clk91a3e00002j3o8kxef2oxt",
-            "givenAnswers": "false,true,false,false"
-        }
+        
     ]
 }
 ```
