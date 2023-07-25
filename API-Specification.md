@@ -1123,13 +1123,23 @@ Request body:
     "answerOfUser":[
         {
             "questionId": "clk6mqnhv0007j3ngmyqglehy",
-            "givenAnswers": [false,false,false,false],
-            "writenAnswer": "hi em"
+            "givenAnswers": {
+                  answerA: true,
+                  answerB: false,
+                  answerC: false,
+                  answerD: false
+             },
+            "writenAnswer": ""
 
         },
         {
             "questionId": "clk6ylcsj0000xaz4jnwla3ur",
-            "givenAnswers": [false,false,true,false],
+            "givenAnswers": {
+                  answerA: true,
+                  answerB: false,
+                  answerC: false,
+                  answerD: false
+             },
             "writenAnswer": ""
         },
         
