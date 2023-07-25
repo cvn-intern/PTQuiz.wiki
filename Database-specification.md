@@ -88,7 +88,7 @@ Columns description:
 | `options`    | TEXT         |             | Options for the question.                                 |
 | `answers`    | TEXT         |             | Correct answers for the question.                         |
 | `image`      | TEXT         |             | Image associated with the question.                       |
-| `type`       | INTEGER      |             | Question type (MCQ, SCQ, Written).                        |
+| `type`       | INTEGER      |             | Question type (MCQ: 0, SCQ: 1, Written: 2, True/False: 3).                        |
 | `createdAt`  | DATETIME(3)  |             | Date and time of question creation.                       |
 | `updatedAt`  | DATETIME(3)  |             | Date and time of last question update.                    |
 
