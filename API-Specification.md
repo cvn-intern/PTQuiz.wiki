@@ -18,8 +18,11 @@
 - [18. Get question](#18-get-question)
 - [19. Get quiz to play game](#19-get-quiz-to-play-game)
 - [20. Play game](#20-play-game)
-- [21. Submit quiz after play game](#21-submit-quiz-after-play-game)
+- [21. Submit quiz after playing game](#21-submit-quiz-after-playing-game)
 - [22. End game after play game](#22-end-game-after-play-game)
+- [23. Create a new question](#23-create-a-new-question)
+- [24. Update a question](#24-update-a-question)
+- [25. Delete a question](#25-delete-a-question)
 
 
 ## API Specification <!-- omit in toc -->
@@ -1235,3 +1238,168 @@ Response codes:
 | 200         | End game successfully | Get result game successfully |
 | 400        | Not found result game        | Not found result game|
 | 500         | Internal Server Error     | An unexpected error occurred.|
+
+### 23. Create a new question
+
+
+```
+POST /api/question/create
+```
+
+Description: Create a new question for quiz of user
+
+Request body:
+```
+{
+  "categoryId": "clk6mopdw0005j3ngsixir2g2",
+  "title": "What is the capital of France?",
+  "optionA": "Paris",
+  "optionB": "London",
+  "optionC": "Berlin",
+  "optionD": "Rome",
+  "answerA": true,
+  "answerB": false,
+  "answerC": false,
+  "answerD": false,
+  "written": // optional
+  "image": // optional
+  "type": 0,
+  "time": 30
+}
+```
+
+Query parameters: 
+```
+{
+    quizId : clkhx3hd00001j2ys5y2t1hbe
+}
+```
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "Submit successfully",
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 201         | Create successfully | Create successfully |
+| 400        | Quiz ID not found       | Quiz ID not found |
+| 400         | Validation failed           | Validate request body with constraints and throw errors if any |
+| 400         | Quiz not found           | Quiz not found in database |
+| 400         | Category not found           | Category not found in database |
+
+### 24. Update a question
+
+
+```
+PUT /api/question/update
+```
+
+Description: Update a question for quiz of user
+
+Request body:
+```
+{
+  "categoryId": "clk6mopdw0005j3ngsixir2g2",
+  "title": "What is the capital of France?",
+  "optionA": "Paris",
+  "optionB": "London",
+  "optionC": "Berlin",
+  "optionD": "Rome",
+  "answerA": true,
+  "answerB": false,
+  "answerC": false,
+  "answerD": false,
+  "written": // optional
+  "image": // optional
+  "type": 0,
+  "time": 30
+}
+```
+
+Query parameters: 
+```
+{
+    questionId : clkhx3hd00001j2ys5y2t1hbe
+}
+```
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "Update Question successfully",
+    "data": {
+        "id": "clkiebm3f0001k6hecgi207oh",
+        "userId": "clk6m84z50000j3osf8z67cwc",
+        "categoryId": "clk6mopdw0005j3ngsixir2g2",
+        "title": "What is the capital of France?",
+        "optionA": "Paris",
+        "optionB": "London",
+        "optionC": "Berlin",
+        "optionD": "Rome",
+        "answerA": true,
+        "answerB": false,
+        "answerC": false,
+        "answerD": false,
+        "written": "",
+        "image": "",
+        "type": 0,
+        "time": 30,
+        "createdAt": "2023-07-25T14:32:20.378Z",
+        "updatedAt": "2023-07-26T01:40:46.111Z"
+    }
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Update successfully | Update successfully |
+| 400        | Question ID not found       | Question ID not found |
+| 400         | Validation failed           | Validate request body with constraints and throw errors if any |
+| 400         | Question not found           | Question not found in database |
+| 400         | Category not found           | Category not found in database |
+|400| Not allow to update question of other user| Not allow to update question of other user|
+
+### 25. Delete a question
+
+
+```
+DELETE /api/question/delete
+```
+
+Description: Delete a question for quiz of user
+
+Request body: None
+
+Query parameters: 
+```
+{
+    questionId : clkhx3hd00001j2ys5y2t1hbe,
+    quizId : clkhx3hd00001j2ys5y2t1hbe
+}
+```
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "Delete Question successfully"
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Delete successfully | Delete successfully |
+| 400        | Question ID not found       | Question ID not found |
+| 400         | Quiz ID not found           | Quiz ID not found |
+|400| Not allow to delete question of other user| Not allow to delete question of other user|
