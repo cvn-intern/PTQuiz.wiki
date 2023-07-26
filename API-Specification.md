@@ -1138,12 +1138,12 @@ Request body:
         {
             "questionId": "clk6ylcsj0000xaz4jnwla3ur",
             "givenAnswers": {
-                  answerA: true,
+                  answerA: false,
                   answerB: false,
                   answerC: false,
                   answerD: false
              },
-            "writenAnswer": ""
+            "writenAnswer": "Day la cross"
         },
         
     ]
