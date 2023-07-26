@@ -887,15 +887,18 @@ Response body :
             "userId": "clk6m84z50000j3osf8z67cwc",
             "categoryId": "clk6mopdw0005j3ngsixir2g2",
             "title": "Question 1",
-            "options": [
-                "a. answer1",
-                "b. answer2",
-                "c. answer3",
-                "d. answer4"
-            ],
-            "answers": [
-                "a. answer1"
-            ],
+            "options": {
+                optionA: "Answer 1";
+                optionB: "Answer 2";
+                optionC: "Answer 3";
+                optionD: "Answer 4";
+            },
+            "answers":{
+                answerA: true;
+                answerB: true;
+                answerC: false;
+                answerD: false;
+            },
             "image": null,
             "type": 0,
             "createdAt": "2023-07-17T08:54:44.851Z",
@@ -906,15 +909,18 @@ Response body :
             "userId": "clk6m84z50000j3osf8z67cwc",
             "categoryId": "clk6mopdw0005j3ngsixir2g2",
             "title": "1+2=",
-            "options": [
-                "a. 1",
-                "b. 2",
-                "c. 3",
-                "d. 4"
-            ],
-            "answers": [
-                "c. 3"
-            ],
+            "options": {
+                optionA: "Answer 1";
+                optionB: "Answer 2";
+                optionC: "Answer 3";
+                optionD: "Answer 4";
+            },
+            "answers":{
+                answerA: true;
+                answerB: true;
+                answerC: false;
+                answerD: false;
+            },
             "image": null,
             "type": 0,
             "createdAt": "2023-07-17T14:26:33.090Z",
@@ -962,15 +968,18 @@ Response body :
         "userId": "clk6m84z50000j3osf8z67cwc",
         "categoryId": "clk6mopdw0005j3ngsixir2g2",
         "title": "Question 1",
-        "options": [
-            "a. answer1",
-            "b. answer2",
-            "c. answer3",
-            "d. answer4"
-        ],
-        "answers": [
-            "a. answer1"
-        ],
+        "options": {
+            optionA: "Answer 1";
+            optionB: "Answer 2";
+            optionC: "Answer 3";
+            optionD: "Answer 4";
+        },
+        "answers":{
+            answerA: true;
+            answerB: true;
+            answerC: false;
+            answerD: false;
+        },
         "image": null,
         "type": 0,
         "createdAt": "2023-07-17T08:54:44.851Z",
@@ -1017,15 +1026,18 @@ Response body :
             "userId": "clk6m84z50000j3osf8z67cwc",
             "categoryId": "clk6mopdw0005j3ngsixir2g2",
             "title": "Question 1",
-            "options": [
-                "a. answer1",
-                "b. answer2",
-                "c. answer3",
-                "d. answer4"
-            ],
-            "answers": [
-                "a. answer1"
-            ],
+            "options": {
+                optionA: "Answer 1";
+                optionB: "Answer 2";
+                optionC: "Answer 3";
+                optionD: "Answer 4";
+            },
+            "answers":{
+                answerA: true;
+                answerB: true;
+                answerC: false;
+                answerD: false;
+            },
             "image": null,
             "type": 0,
             "createdAt": "2023-07-17T08:54:44.851Z",
@@ -1036,15 +1048,18 @@ Response body :
             "userId": "clk6m84z50000j3osf8z67cwc",
             "categoryId": "clk6mopdw0005j3ngsixir2g2",
             "title": "1+2=",
-            "options": [
-                "a. 1",
-                "b. 2",
-                "c. 3",
-                "d. 4"
-            ],
-            "answers": [
-                "c. 3"
-            ],
+            "options": {
+                optionA: "Answer 1";
+                optionB: "Answer 2";
+                optionC: "Answer 3";
+                optionD: "Answer 4";
+            },
+            "answers":{
+                answerA: true;
+                answerB: true;
+                answerC: false;
+                answerD: false;
+            },
             "image": null,
             "type": 0,
             "createdAt": "2023-07-17T14:26:33.090Z",
