@@ -23,6 +23,9 @@
 - [23. Create a new question](#23-create-a-new-question)
 - [24. Update a question](#24-update-a-question)
 - [25. Delete a question](#25-delete-a-question)
+- [26. Create a quiz](#26-create-a-quiz)
+- [27. Update a quiz](#27-update-a-quiz)
+- [28. Delete a quiz](#28-delete-a-quiz)
 
 
 ## API Specification <!-- omit in toc -->
@@ -1293,8 +1296,28 @@ Query parameters:
 Response body :
 ```
 {
-    "statusCode": 200,
-    "message": "Submit successfully",
+    "statusCode": 201,
+    "message": "Create Question successfully",
+    "data": {
+        "id": "clkkghujh0001j2q008c1z9wt",
+        "userId": "clk6xxrqx0000k6kffejm2vfy",
+        "categoryId": "clk6mopdw0005j3ngsixir2g2",
+        "title": "What is the capital of France?",
+        "optionA": "Paris",
+        "optionB": "London",
+        "optionC": "Berlin",
+        "optionD": "Rome",
+        "answerA": true,
+        "answerB": false,
+        "answerC": false,
+        "answerD": false,
+        "written": "",
+        "image": "",
+        "type": 0,
+        "time": 30,
+        "createdAt": "2023-07-27T01:08:42.844Z",
+        "updatedAt": "2023-07-27T01:08:42.844Z"
+    }
 }
 ```
 
@@ -1384,8 +1407,6 @@ Response codes:
 |400| Not allow to update question of other user| Not allow to update question of other user|
 
 ### 25. Delete a question
-
-
 ```
 DELETE /api/question/delete
 ```
@@ -1417,4 +1438,171 @@ Response codes:
 | 200         | Delete successfully | Delete successfully |
 | 400        | Question ID not found       | Question ID not found |
 | 400         | Quiz ID not found           | Quiz ID not found |
+|400| Not allow to delete question of other user| Not allow to delete question of other user|
+
+### 26. Create a quiz
+```
+POST /api/quizzes/create
+```
+
+Description: Create a quiz for user
+
+Request form: 
+| Key | Value| Description |
+| ------------ | ------ | ------ |
+| title       | string | title of quiz |
+| point        | number | point of quiz |
+| passingPoint        | number | passing point of quiz |
+| description        | string | description of quiz (optional) |
+| image        | file | thumbnail of quiz (optional) |
+| durationMins        | number | duration of quiz (optional) |
+| difficultyLevel        | number | difficulty level of quiz (optional) |
+| isPublic        | boolean | is public of quiz (optional) |
+| isRandom        | boolean | is random of quiz (optional) |
+| isRandomOption        | boolean | is random option of quiz (optional) |
+| startDate       | datetime | start date of quiz (optional) |
+| endDate        | datetime | end date of quiz (optional) |
+
+Query parameters: None
+
+Response body :
+```
+{
+    "statusCode": 201,
+    "message": "Create Quiz successfully",
+    "data": {
+        "id": "clkkgt1fd0001j2r060y1ebbu",
+        "userId": "clk6xxrqx0000k6kffejm2vfy",
+        "title": "Sample title",
+        "numberQuestions": 0,
+        "description": "This is a sample quiz description.",
+        "image": "https://w7.pngwing.com/pngs/208/686/png-transparent-trivia-quiz-2018-commonwealth-games-entertainment-make-thumbnail.png",
+        "durationMins": 30,
+        "isRandom": false,
+        "isRandomOption": false,
+        "attempts": 3,
+        "point": 100,
+        "passingPoint": 70,
+        "passed": true,
+        "difficultyLevel": 2,
+        "startDate": "2023-07-27T01:17:24.983Z",
+        "endDate": "2023-07-27T01:17:24.983Z",
+        "isActivated": false,
+        "isShared": false,
+        "createdAt": "2023-07-27T01:17:24.985Z",
+        "updatedAt": "2023-07-27T01:17:24.985Z"
+    }
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 201         | Create successfully | Create successfully |
+| 400         | Validation failed           | Validate request body with constraints and throw errors if any |
+| 400 | Image size too large | Image size must be smaller than 5MB |
+
+### 27. Update a quiz
+```
+PUT /api/quizzes/update
+```
+
+Description: Update a quiz for user
+
+Request form: 
+| Key | Value| Description |
+| ------------ | ------ | ------ |
+| title       | string | title of quiz |
+| point        | number | point of quiz |
+| passingPoint        | number | passing point of quiz |
+| description        | string | description of quiz (optional) |
+| image        | file | thumbnail of quiz (optional) |
+| durationMins        | number | duration of quiz (optional) |
+| difficultyLevel        | number | difficulty level of quiz (optional) |
+| isPublic        | boolean | is public of quiz (optional) |
+| isRandom        | boolean | is random of quiz (optional) |
+| isRandomOption        | boolean | is random option of quiz (optional) |
+| startDate       | datetime | start date of quiz (optional) |
+| endDate        | datetime | end date of quiz (optional) |
+
+Query parameters: 
+```
+{
+    quizId : clkhx3hd00001j2ys5y2t1hbe
+}
+```
+
+Response body :
+```
+{
+    "statusCode": 201,
+    "message": "Update Quiz successfully",
+    "data": {
+        "id": "clkkgt1fd0001j2r060y1ebbu",
+        "userId": "clk6xxrqx0000k6kffejm2vfy",
+        "title": "Sample title",
+        "numberQuestions": 0,
+        "description": "This is a sample quiz description.",
+        "image": "https://w7.pngwing.com/pngs/208/686/png-transparent-trivia-quiz-2018-commonwealth-games-entertainment-make-thumbnail.png",
+        "durationMins": 30,
+        "isRandom": false,
+        "isRandomOption": false,
+        "attempts": 3,
+        "point": 100,
+        "passingPoint": 70,
+        "passed": true,
+        "difficultyLevel": 2,
+        "startDate": "2023-07-27T01:17:24.983Z",
+        "endDate": "2023-07-27T01:17:24.983Z",
+        "isActivated": false,
+        "isShared": false,
+        "createdAt": "2023-07-27T01:17:24.985Z",
+        "updatedAt": "2023-07-27T01:17:24.985Z"
+    }
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Update successfully | Update successfully |
+| 400         | Validation failed           | Validate request body with constraints and throw errors if any |
+| 400 | Image size too large | Image size must be smaller than 5MB |
+| 400 | Not allow to update quiz of other user | Not allow to update quiz of other user |
+| 400 | Quiz not found | Quiz not found |
+| 400 | Quiz ID not found | Quiz ID not found |
+
+### 28. Delete a quiz
+```
+DELETE /api/quizzes/delete
+```
+
+Description: Delete a quiz of user
+
+Request body: None
+
+Query parameters: 
+```
+{
+    quizId : clkhx3hd00001j2ys5y2t1hbe
+}
+```
+
+Response body :
+```
+{
+    "statusCode": 200,
+    "message": "Delete Quiz successfully"
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Delete successfully | Delete successfully |
+| 400         | Quiz ID not found           | Quiz ID not found |
+| 400        | Quiz not found           | Quiz not found in database |
 |400| Not allow to delete question of other user| Not allow to delete question of other user|
