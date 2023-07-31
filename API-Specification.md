@@ -1266,25 +1266,23 @@ POST /api/question/create
 
 Description: Create a new question for quiz of user
 
-Request body:
-```
-{
-  "categoryId": "clk6mopdw0005j3ngsixir2g2",
-  "title": "What is the capital of France?",
-  "optionA": "Paris",
-  "optionB": "London",
-  "optionC": "Berlin",
-  "optionD": "Rome",
-  "answerA": true,
-  "answerB": false,
-  "answerC": false,
-  "answerD": false,
-  "written": // optional
-  "image": // optional
-  "type": 0,
-  "time": 30
-}
-```
+Form body:
+| Key | Value| Description |
+| ------------ | ------ | ------ |
+| categoryId | string | Id of category |
+| title | string | Title of question |
+| optionA | string | Option A of question |
+| optionB | string | Option B of question |
+| optionC | string | Option C of question |
+| optionD | string | Option D of question |
+| answerA | boolean | Answer A of question |
+| answerB | boolean | Answer B of question |
+| answerC | boolean | Answer C of question |
+| answerD | boolean | Answer D of question |
+| written | string | Written answer of question |
+| image | string | Image of question |
+| type | number | Type of question |
+| time | number | Time of question |
 
 Query parameters: 
 ```
@@ -1340,25 +1338,23 @@ PUT /api/question/update
 
 Description: Update a question for quiz of user
 
-Request body:
-```
-{
-  "categoryId": "clk6mopdw0005j3ngsixir2g2",
-  "title": "What is the capital of France?",
-  "optionA": "Paris",
-  "optionB": "London",
-  "optionC": "Berlin",
-  "optionD": "Rome",
-  "answerA": true,
-  "answerB": false,
-  "answerC": false,
-  "answerD": false,
-  "written": // optional
-  "image": // optional
-  "type": 0,
-  "time": 30
-}
-```
+Form body:
+| Key | Value| Description |
+| ------------ | ------ | ------ |
+| categoryId | string | Id of category |
+| title | string | Title of question |
+| optionA | string | Option A of question |
+| optionB | string | Option B of question |
+| optionC | string | Option C of question |
+| optionD | string | Option D of question |
+| answerA | boolean | Answer A of question |
+| answerB | boolean | Answer B of question |
+| answerC | boolean | Answer C of question |
+| answerD | boolean | Answer D of question |
+| written | string | Written answer of question |
+| image | string | Image of question |
+| type | number | Type of question |
+| time | number | Time of question |
 
 Query parameters: 
 ```
