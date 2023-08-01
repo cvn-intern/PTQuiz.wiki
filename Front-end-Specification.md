@@ -324,7 +324,7 @@ User logged in
 ## 9.2. Library screen
 
 ![Library screen 1](https://lh3.googleusercontent.com/AJKEnvCjv-3eK7Jv7mrF6bvPBYKmTm2d7FUkTpWukYPHy9XjkoC3fh0TVoqEO5gfwQ50xFNuTODhufaotUItpvs0lP9IQ_R-5CELZhzlqR3xo385GD_v3wz8xvIG8Z1wGpMmdXQNuMi0rM87tFw167I)
-![Library screen 2](https://lh6.googleusercontent.com/rzQXxN5s1atoN6Y4_CciQPPDUJQ6gcmwWPiqBFoLJgBte0zrxo9ud-FUUOtODQNEQWQeKP5rMdeESZoEF_QLeAQjEQZg78AVBMIePFflmjB7D5coH98CPFHWOq6WHDc7PYfJMsfft79GcyzDmEzfMU0)
+![Library screen 2](https://ibb.co/Zd9bn2m)
 
 ## 9.3. Summary:
 
@@ -333,30 +333,22 @@ User wants to view their library which have quizzes
 ## 9.4. Items description:
 
 -  Item-1: Library
--  Item-2: Search
--  Item-3: Sort
--  Item-4: Create Quizzes
--  Item-5: Quizzes
--  Item-6: Edit Quizzes
--  Item-7: Start Quizzes
+-  Item-2: Create Quizzes
+-  Item-3: Quizzes
+-  Item-4: Edit Quizzes
+-  Item-5: Start Quizzes
+-  Item-6: Pagination
 
 ## 9.5. Operations:
 
 -  If user wants to view their library, user click Item-1
    -  if their library have not Quizzes, screen is screen 1
    -  if their library have not Quizzes, screen is screen 2
--  If user wants to search Quizzes:
-   -  User click Item-2
-   -  User input name of Quizzes into Item-2
-   -  System show Quizzes have name match input name entered
--  If user wants to sort Quizzes by date created, click item-3:
-   -  When the arrow is pointing down, the system sorts from first to last created date
-   -  when the arrow is pointing up, the system sorts from last to first created date
--  If user wants to create questions for Quizzes, click item-4:
+-  If user wants to create questions for Quizzes, click item-2:
    -  System show screen of Create questions
--  If user wants to edit infor and questions in Quizzes, user clicks item-6:
+-  If user wants to edit infor and questions in Quizzes, user clicks item-3:
    -  System show screen of Edit questions
--  If user want to start Host game in Quizzes, user clicks item-7:
+-  If user want to start Host game in Quizzes, user clicks item-4:
    -  System show screen of Host game
 
 ---
