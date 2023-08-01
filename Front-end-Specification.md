@@ -324,7 +324,7 @@ User logged in
 ## 9.2. Library screen
 
 ![Library screen 1](https://lh3.googleusercontent.com/AJKEnvCjv-3eK7Jv7mrF6bvPBYKmTm2d7FUkTpWukYPHy9XjkoC3fh0TVoqEO5gfwQ50xFNuTODhufaotUItpvs0lP9IQ_R-5CELZhzlqR3xo385GD_v3wz8xvIG8Z1wGpMmdXQNuMi0rM87tFw167I)
-![Library screen 2](https://ibb.co/Zd9bn2m)
+![Library screen 2](https://i.ibb.co/5TZJNKF/Capture.png)
 
 ## 9.3. Summary:
 
