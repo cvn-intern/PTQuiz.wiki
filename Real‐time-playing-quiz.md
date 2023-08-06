@@ -7,6 +7,8 @@
 - `WebSocketJwtGuard` is used to verify the token sent from the client to the server. If the token is valid, the client can access the socket server. Otherwise, the client will be disconnected.
 - `@UseGuards(WebSocketJwtGuard)` is used to apply the `WebSocketJwtGuard` to the entire `SocketGateway` class.
 #### Overall description:
+| Description         | Method                    | Listen channel            | Emit channel       |
+| ------------------- | ------------------------- | ------------------------- | ------------------ |
 | Join room           | `handleJoinRoom`          | `JOIN_ROOM`               | `JOINED`           |
 | Leave room          | `handleLeaveRoom`         | `LEAVE_ROOM`              | `ROOM_USERS`       |
 | Send message        | `handleMessage`           | `SEND_MESSAGE`            | `ROOM_MESSAGES`    |
