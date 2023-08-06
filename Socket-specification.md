@@ -46,7 +46,7 @@
 }
 ```
 - If the client is successfully joined the room, the `isJoined` will be `true`. Otherwise, it will be `false`.
-- After the client is joined the room, the server will send a `ROOM_USERS` event to all clients in the room. The `ROOM_USERS` event is used to display all clients in the room.
+- After the client joined the room, the server will send a `ROOM_USERS` event to all clients in the room. The `ROOM_USERS` event is used to display all clients in the room.
 
 ##### `handleLeaveRoom`
 
