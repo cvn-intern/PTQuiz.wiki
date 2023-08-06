@@ -7,23 +7,23 @@
 - `WebSocketJwtGuard` is used to verify the token sent from the client to the server. If the token is valid, the client can access the socket server. Otherwise, the client will be disconnected.
 - `@UseGuards(WebSocketJwtGuard)` is used to apply the `WebSocketJwtGuard` to the entire `SocketGateway` class.
 #### Overall description:
-| Description             | Method                       | Listen channel            | Emit channel       |
-| ----------------------- | ---------------------------- | ------------------------- | ------------------ |
-| Join room               | `handleJoinRoom`             | `JOIN_ROOM`               | `JOINED`           |
-| Leave room              | `handleLeaveRoom`            | `LEAVE_ROOM`              | `ROOM_USERS`       |
-| Send message            | `handleMessage`              | `SEND_MESSAGE`            | `ROOM_MESSAGES`    |
-| Check if user is host   | `handleIsHost`               | `IS_HOST`                 | `IS_HOST`          |
-| Start game              | `handleStartQuiz`            | `START_GAME`              | `STARTED`          |
-| End game                | `handleEndGame`              | `END_GAME`                | `ENDED`            |
-| Get quiz questions      | `handleGetQuestions`         | `GET_QUIZ_QUESTIONS`      | `QUIZ_QUESTIONS`   |
-| Change question pointer | `handleGetQuestion`          | `CHANGE_QUESTION_POINTER` | `QUESTION_POINTER` |
-| Pick answer             | `handlePickAnswer`           | `PICK_ANSWER`             | `ANSWER_RESULT`    |
-| Get answer question     | `handleGetAnswerQuestion`    | `GET_ANSWER_QUESTION`     | `ANSWER_QUESTION`  |
-| Show gif question       | `handleGifQuestion`          | `GIF_QUESTION`            | `GIF_QUESTION`     |
-| Get room info           | `handleRoomInfo`             | `GET_ROOM_INFO`           | `ROOM_INFO`        |
-| Change room visibility  | `handleChangeRoomVisibility` | `CHANGE_ROOM_VISIBILITY`  | `ROOM_VISIBILITY`  |
-| Change room count       | `handleChangeRoomCount`      | `CHANGE_ROOM_COUNT`       | `ROOM_COUNT`       |
-| Kick user               | `handleKickUser`             | `KICK_USER`               | `BE_KICKED`        |
+| Description         | Method                    | Listen channel            | Emit channel       |
+| ------------------- | ------------------------- | ------------------------- | ------------------ |
+| Join room           | `handleJoinRoom`          | `JOIN_ROOM`               | `JOINED`           |
+| Leave room          | `handleLeaveRoom`         | `LEAVE_ROOM`              | `ROOM_USERS`       |
+| Send message        | `handleMessage`           | `SEND_MESSAGE`            | `ROOM_MESSAGES`    |
+| Check is host       | `handleIsHost`            | `CHECK_IS_HOST`           | `IS_HOST`          |
+| Start quiz          | `handleStartQuiz`         | `START_QUIZ`              | `STARTED`          |
+| End quiz            | `handleEndGame`           | `END_QUIZ`                | `ENDED`            |
+| Get questions       | `handleGetQuestions`      | `GET_QUESTIONS_BY_QUIZ`   | `QUESTIONS`        |
+| Get question        | `handleGetQuestion`       | `CHANGE_QUESTION_POINTER` | `QUESTION_POINTER` |
+| Pick answer         | `handlePickAnswer`        | `PICK_ANSWER`             | `ANSWER_RESULT`    |
+| Get answer question | `handleGetAnswerQuestion` | `GET_ANSWER_QUESTION`     | `ANSWER_QUESTION`  |
+| Gif question        | `handleGifQuestion`       | `GET_GIF_QUESTION`        | `GIF_QUESTION`     |
+| Get room info       | `handleRoomInfo`          | `GET_ROOM_INFO`           | `ROOM_INFO`        |
+| Set private room    | `handleSetPrivateRoom`    | `SET_PRIVATE_ROOM`        | `IS_PRIVATE_ROOM`  |
+| Set room capacity   | `handleSetRoomCapacity`   | `SET_ROOM_CAPACITY`       | `ROOM_CAPACITY`    |
+| Kick user           | `handleKickUser`          | `KICK_USER`               | `BE_KICKED`        |
 
 #### Methods:
 
