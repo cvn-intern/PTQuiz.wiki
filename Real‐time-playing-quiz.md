@@ -7,23 +7,23 @@
 - `WebSocketJwtGuard` is used to verify the token sent from the client to the server. If the token is valid, the client can access the socket server. Otherwise, the client will be disconnected.
 - `@UseGuards(WebSocketJwtGuard)` is used to apply the `WebSocketJwtGuard` to the entire `SocketGateway` class.
 #### Overall description:
-| Description         | Method                    | Listen channel            | Emit channel       |
-| ------------------- | ------------------------- | ------------------------- | ------------------ |
-| Join room           | `handleJoinRoom`          | `JOIN_ROOM`               | `JOINED`           |
-| Leave room          | `handleLeaveRoom`         | `LEAVE_ROOM`              | `ROOM_USERS`       |
-| Send message        | `handleMessage`           | `SEND_MESSAGE`            | `ROOM_MESSAGES`    |
-| Check room host     | `handleCheckIsHost`       | `CHECK_IS_HOST`           | `IS_HOST`          |
-| Start quiz          | `handleStartQuiz`         | `START_QUIZ`              | `STARTED`          |
-| End quiz            | `handleEndQuiz`           | `END_QUIZ`                | `ENDED`            |
-| Get questions       | `handleGetQuestions`      | `GET_QUESTIONS_BY_QUIZ`   | `QUESTIONS`        |
-| Get question        | `handleGetQuestion`       | `CHANGE_QUESTION_POINTER` | `QUESTION_POINTER` |
-| Pick answer         | `handlePickAnswer`        | `PICK_ANSWER`             | `ANSWER_RESULT`    |
-| Get answer question | `handleGetAnswerQuestion` | `GET_ANSWER_QUESTION`     | `ANSWER_QUESTION`  |
-| Gif question        | `handleGifQuestion`       | `GET_GIF_QUESTION`        | `GIF_QUESTION`     |
-| Get room info       | `handleRoomInfo`          | `GET_ROOM_INFO`           | `ROOM_INFO`        |
-| Set private room    | `handleSetPrivateRoom`    | `SET_PRIVATE_ROOM`        | `IS_PRIVATE_ROOM`  |
-| Set room capacity   | `handleSetRoomCapacity`   | `SET_ROOM_CAPACITY`       | `ROOM_CAPACITY`    |
-| Kick user           | `handleKickUser`          | `KICK_USER`               | `BE_KICKED`        |
+| Description         | Method                    | Listen channel          | Emit channel      |
+| ------------------- | ------------------------- | ----------------------- | ----------------- |
+| Join room           | `handleJoinRoom`          | `JOIN_ROOM`             | `JOINED`          |
+| Leave room          | `handleLeaveRoom`         | `LEAVE_ROOM`            | `ROOM_USERS`      |
+| Send message        | `handleMessage`           | `SEND_MESSAGE`          | `ROOM_MESSAGES`   |
+| Check room host     | `handleCheckIsHost`       | `CHECK_IS_HOST`         | `IS_HOST`         |
+| Start quiz          | `handleStartQuiz`         | `START_QUIZ`            | `STARTED`         |
+| End quiz            | `handleEndQuiz`           | `END_QUIZ`              | `ENDED`           |
+| Get questions       | `handleGetQuestions`      | `GET_QUESTIONS_BY_QUIZ` | `QUESTIONS`       |
+| Get next question   | `handleGetNextQuestion`   | `GET_NEXT_QUESTION`     | `NEXT_QUESTION`   |
+| Pick answer         | `handlePickAnswer`        | `PICK_ANSWER`           | `ANSWER_RESULT`   |
+| Get answer question | `handleGetAnswerQuestion` | `GET_ANSWER_QUESTION`   | `ANSWER_QUESTION` |
+| Gif question        | `handleGifQuestion`       | `GET_GIF_QUESTION`      | `GIF_QUESTION`    |
+| Get room info       | `handleRoomInfo`          | `GET_ROOM_INFO`         | `ROOM_INFO`       |
+| Set private room    | `handleSetPrivateRoom`    | `SET_PRIVATE_ROOM`      | `IS_PRIVATE_ROOM` |
+| Set room capacity   | `handleSetRoomCapacity`   | `SET_ROOM_CAPACITY`     | `ROOM_CAPACITY`   |
+| Kick user           | `handleKickUser`          | `KICK_USER`             | `BE_KICKED`       |
 
 #### Methods:
 
