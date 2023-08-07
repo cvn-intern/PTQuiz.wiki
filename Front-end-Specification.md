@@ -352,7 +352,9 @@ User logged in
 
 ## 10.2. Info quizzes screen
 
-![Info quizzes screen](https://lh6.googleusercontent.com/7feF_MhJalNupTWrA7lbpYMx4vXucF3pfhKAsy7bc-2e5yt9KLEtD0LKus9OGDM_-J1NBU82MN_qc014aKz_oDAZ_VJr3yEbVtzJuJ4x-YBztMYBFJwlmFOpCHD78XqNgllIqtKxax69-IdgN7HoE1k)
+![Info quizzes screen](https://lh3.googleusercontent.com/it2eCkPkpZJCGthAN48MNRc20tNgK4wk47jp9WfDpASnWFxrUA2l1Zgdkom7VIC2ykt861xo3s2F-JIzwCvfqkMhQAdd7I-3UxVgXhdD6M6wt1fMAZTONgNdTUb-uBkEL2xT8CRJdnDH-Z3My2O2zbw)
+![Info quizzes screen](https://lh6.googleusercontent.com/d8IZj3Oebid7jrLs2D7UTLgL3_NPMmQeNApEodmReedIhiG-MmgUoSfP4BE1aD-Y9sfTci4Be6jG55Zi87PXRYVu3JGiulw5MX2fuYeWFR1uTvjZhyk4HB-0CiL-E9Qwv8T7ijs5o4E8b5mtm4bscCc=s360)
+![Info quizzes screen](https://lh4.googleusercontent.com/ZfHoedIRtcYjy0iUpJFpq6z_DkO2p3CTMLSnLQyU9yzq9MrCWzzpctTRQSpH4Wze6YNX6-RPCoWGS0d-DGc0tjFbnMmiBvMhEuiZXM0UBP5i75R4n9slTp5SoTQKc8w2c48xCS2SaCWuMcPk7qWT5tU=s360)
 
 ## 10.3. Summary:
 
@@ -360,29 +362,29 @@ When user create a quiz, they can get quiz info or edit it.
 
 ## 10.4. Items description:
 
--  Item-1: Title Quizzes input field
--  Item-2: Public share quizzes input filed
--  Item-3: Category input field
--  Item-4: Level input field
--  Item-5: Time duration input field
--  Item-6: End data datetime input field
+-  Item-1: Title Quiz input
+-  Item-2: Level ipnut field
+-  Item-3: Passing point input
+-  Item-4: Total point input
+-  Item-5: Category of quiz input
+-  Item-6: Decription input
 -  Item-7: Thumbnail image filed
--  Item-8: Cancel button
--  Item-9: Save button
--  Item-10: Category select field
--  Item-11 Calender input filed
+-  Item-8: Save button
+-  Item-9: Level quiz dropdown
+-  Item-10: Category dropdown
+
 
 ## 10.5. Operations:
 
 -  Users can change the value in item-1, item-2, item-3, item-4, item-5, item-6 and item-7:
-   -  Item-2 can turn on public share or turn off public share
-   -  The value in item-5 must be a number
-   -  The value in item-6 must be datetime format
-   -  When item-3 is clicked, item-10 will be shown. Users will choose category from item-10
-   -  When item-6 is clicked, item-11 will be shown. Users will choose the date from item-11.
--  If Item-8 is clicked, any modifications made to the input fields will be disregarded and will not be saved.
--  If Item-9 is clicked:
-   -  If all cases are valid, new changes will be saved into the system.
+   -  Item-1 (Title Quiz Input): Users can input or edit the title of the quiz in this field, providing a clear and descriptive name for the quiz they are creating or modifying.
+   -  Item-2 (Level Input Field): Users can input or edit the level of the quiz in this field. The level might indicate the difficulty level of the quiz, when clicked, system show item-9
+   -  Item-3 (Passing Point Input): Users can input or edit the passing point for the quiz in this field. It represents the minimum score a participant needs to achieve to pass the quiz successfully.
+   -  Item-4 (Total Point Input): Users can input or edit the total point value for the quiz in this field. This value might represent the maximum achievable score for the quiz.
+   -  Item-5 (Category of Quiz Input): Users can input or edit the category of the quiz in this field. This helps categorize the quiz into relevant topics or themes, when clicked, system show item-10
+   -  Item-6 (Description Input): Users can input or edit a description for the quiz in this field. The description might provide additional context, instructions, or information about the quiz.
+   -  Item-7 (Thumbnail Image Field): Users can upload or change a thumbnail image for the quiz. This image could visually represent the quiz and make it more engaging for participants.
+-  Item-8 (Save Button): Clicking this button saves the changes made to the quiz details, including the title, level, passing point, total point, category, description, and thumbnail image.
 
 ---
 
