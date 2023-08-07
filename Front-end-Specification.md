@@ -6,7 +6,7 @@
 -  [6. Reset new Password](#6-reset-new-password)
 -  [7. Landing Page](#7-landing-page)
 -  [8. Discovery](#8-discovery)
--  [9. Library](#9-library)
+-  [9. My quizzes](#9-my-quizzes)
 -  [10. Info quizzes](#10-info-quizzes)
 -  [11. Create question](#11-create-question)
 -  [12. Waiting ( Participant )](#12-waiting--participant-)
