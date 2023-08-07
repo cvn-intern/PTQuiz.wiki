@@ -535,7 +535,89 @@ export class SocketGateway
         return true;
     }
 } -->
+<!-- {
+    "isHost": true,
+    "room": {
+        "id": "cll0aqram0009j9s84egk12vt",
+        "PIN": "220316",
+        "userId": "clkl8ou1p0000q1qm2j3mdl34",
+        "isPublic": false,
+        "isClosed": false,
+        "isStarted": false,
+        "count": 2,
+        "type": 2
+    },
+    "user": {
+        "aliasName": "Super Shy",
+        "displayName": "Gia Phong Ngo"
+    },
+    "roomPassword": "86947"
+} -->
+<!-- {
+    "isHost": true
+} -->
+<!-- {
+    "roomPIN": "220316",
+    "aliasName": "Super Shy",
+    "roomPassword": ""
+} -->
 
+<!-- [
+    {
+        "id": "cll0hnqo40001j9ookzivmcjb",
+        "displayName": "Super Shy",
+        "avatar": "https://media1.giphy.com/media/hwrvOUAwdcgwltXhiB/giphy.gif?cid=ecf05e471vq98sjw5lexjt8kct8rhch7hktggsrrmquhzwgx&ep=v1_gifs_related&rid=giphy.gif&ct=s",
+        "isHost": true,
+        "point": 0,
+        "correct": 0
+    },
+    {
+        "id": "cll0hp51e0005j9ooakpogejk",
+        "displayName": "Cùi",
+        "avatar": "https://media4.giphy.com/media/RaxcELylDIaDnbWWtl/giphy.gif?cid=ecf05e47qpagl2cg9lueva249mxoedai6tq0ov4dal00urg4&ep=v1_gifs_related&rid=giphy.gif&ct=s",
+        "isHost": false,
+        "point": 0,
+        "correct": 0
+    }
+] -->
+<!-- {
+    "isPublic": false
+} -->
+
+<!-- [
+    {
+        "id": "clklx5eyk000ubi014mxhiwq3",
+        "categoryId": "clk6mopdw0005j3ngsixir2g2",
+        "title": "day la cross",
+        "options": {
+            "optionA": "",
+            "optionB": "",
+            "optionC": "",
+            "optionD": ""
+        },
+        "image": "",
+        "type": 2,
+        "time": 20,
+        "createdAt": "2023-07-28T01:42:42.429Z",
+        "updatedAt": "2023-07-28T01:42:42.429Z"
+    },
+    {
+        "id": "clklx9niv000ybi01ff6qbkv4",
+        "categoryId": "clk6mopdw0005j3ngsixir2g2",
+        "title": "cc",
+        "options": {
+            "optionA": "ád",
+            "optionB": "ád",
+            "optionC": "ád",
+            "optionD": "ád"
+        },
+        "image": "",
+        "type": 1,
+        "time": 20,
+        "createdAt": "2023-07-28T01:46:00.151Z",
+        "updatedAt": "2023-07-28T01:46:00.151Z"
+    }
+] -->
 
 ## Real-time playing quiz
 
@@ -579,12 +661,28 @@ export class SocketGateway
     roomPassword: string;
 }
 ```
+Example:
+```typescript
+{
+    "roomPIN": "220316",
+    "aliasName": "Super Shy",
+    "roomPassword": ""
+}
+```
 - The server will send the following data to the client:
 ```typescript
 {
     status: boolean;
     message: string;
     isJoined: boolean;
+}
+```
+Example:
+```typescript
+{
+    "status": true,
+    "message": "Joined room successfully",
+    "isJoined": true
 }
 ```
 - If the client is successfully joined the room, the `isJoined` will be `true`. Otherwise, it will be `false`.
@@ -599,6 +697,24 @@ export class SocketGateway
     signal: 'join' | 'leave';
 }
 ```
+Example:
+```typescript
+{
+    "roomParticipants": [
+        {
+            "id": "cll0hnqo40001j9ookzivmcjb",
+            "displayName": "Super Shy",
+            "avatar": "https://media1.giphy.com/media/hwrvOUAwdcgwltXhiB/giphy.gif?cid=ecf05e471vq98sjw5lexjt8kct8rhch7hktggsrrmquhzwgx&ep=v1_gifs_related&rid=giphy.gif&ct=s"
+        },
+        {
+            "id": "cll0hp51e0005j9ooakpogejk",
+            "displayName": "Cùi",
+            "avatar": "https://media4.giphy.com/media/RaxcELylDIaDnbWWtl/giphy.gif?cid=ecf05e47qpagl2cg9lueva249mxoedai6tq0ov4dal00urg4&ep=v1_gifs_related&rid=giphy.gif&ct=s"
+        }
+    ],
+    "signal": "join"
+}
+```
 
 ##### `handleLeaveRoom`
 
@@ -607,6 +723,12 @@ export class SocketGateway
 ```typescript
 {
     roomPIN: string;
+}
+```
+Example:
+```typescript
+{
+    "roomPIN": "220316"
 }
 ```
 - After the client left the room, the server will send a `ROOM_USERS` event to all clients in the room. The `ROOM_USERS` event is used to display all clients in the room:
@@ -620,15 +742,35 @@ export class SocketGateway
     signal: 'join' | 'leave';
 }
 ```
+Example :
+```typescript
+{
+    "roomParticipants": [
+        {
+            "id": "cll0hnqo40001j9ookzivmcjb",
+            "displayName": "Super Shy",
+            "avatar": "https://media1.giphy.com/media/hwrvOUAwdcgwltXhiB/giphy.gif?cid=ecf05e471vq98sjw5lexjt8kct8rhch7hktggsrrmquhzwgx&ep=v1_gifs_related&rid=giphy.gif&ct=s"
+        }
+    ],
+    "signal": "leave"
+}
+```
 
-##### `handleMessage`
+##### `handleSendMessage`
 
-- This method is used to handle the `SEND_MESSAGE` event. When the client sends a `SEND_MESSAGE` event to the server, the server will handle the event and send a `ROOM_MESSAGES` event to all the clients.
+- This method is used to handle the `SEND_MESSAGE` event. When the client sends a `SEND_MESSAGE` event to the server, the server will handle the event and send a `ROOM_MESSAGES` event to all the clients in room.
 - The client will send the following data to the server:
 ```typescript
 {
     roomPIN: string;
     content: string;
+}
+```
+Example:
+```typescript
+{
+    "roomPIN": "220316",
+    "content": "Hello"
 }
 ```
 
@@ -643,11 +785,114 @@ export class SocketGateway
     content: string;
 }
 ```
+Example:
+```typescript
+{
+    "user": {
+        "id": "cll0hnqo40001j9ookzivmcjb",
+        "displayName": "Super Shy",
+        "avatar": "https://media1.giphy.com/media/hwrvOUAwdcgwltXhiB/giphy.gif?cid=ecf05e471vq98sjw5lexjt8kct8rhch7hktggsrrmquhzwgx&ep=v1_gifs_related&rid=giphy.gif&ct=s"
+    },
+    "content": "Hello"
+}
+```
 
-##### `handleIsHost`
+##### `handleHostMessage`
 
-- This method is used to handle the `IS_HOST` event. When the client sends a `IS_HOST` event to the server, the server will handle the event and send a `IS_HOST` event to the client. The `IS_HOST` event is used to check if the client is the host of the room.
+- This method is used to handle the `SEND_HOST_MESSAGE` event. When the client sends a `SEND_HOST_MESSAGE` event to the server, the server will handle the event and send a `HOST_MESSAGE` event to all the clients in room.
 
+- The client will send the following data to the server:
+```typescript
+{
+    roomPIN: string;
+    content: string;
+}
+```
+
+- After the server receives the `SEND_HOST_MESSAGE` event, the server will send a `HOST_MESSAGE` event to all clients in the room:
+```typescript
+{
+    user: {
+        id: string;
+        displayName: string;
+        avatar: string;
+    };
+    content: string;
+}
+```
+
+##### `handleReaction`
+
+- This method is used to handle the `SEND_REACTION` event. When the client sends a `SEND_REACTION` event to the server, the server will handle the event and send a `ROOM_REACTIONS` event to all the clients in room.
+
+- The client will send the following data to the server:
+```typescript
+{
+    roomPIN: string;
+    reaction: string;
+}
+```
+Example:
+```typescript
+{
+    "roomPIN": "220316",
+    "reaction": "👍"
+}
+```
+
+- After the server receives the `SEND_REACTION` event, the server will send a `ROOM_REACTIONS` event to all clients in the room:
+```typescript
+{
+    user: {
+        id: string;
+        displayName: string;
+        avatar: string;
+    };
+    reaction: string;
+}
+```
+Example:
+```typescript
+{
+    "user": {
+        "id": "cll0hnqo40001j9ookzivmcjb",
+        "displayName": "Super Shy",
+        "avatar": "https://media1.giphy.com/media/hwrvOUAwdcgwltXhiB/giphy.gif?cid=ecf05e471vq98sjw5lexjt8kct8rhch7hktggsrrmquhzwgx&ep=v1_gifs_related&rid=giphy.gif&ct=s"
+    },
+    "reaction": "👍"
+}
+```
+##### `handleCheckIsHost`
+
+- This method is used to handle the `CHECK_IS_HOST` event. When the client sends a `CHECK_IS_HOST` event to the server, the server will handle the event and send a `IS_HOST` event to the client.
+- The client will send the following data to the server:
+```typescript
+{
+    roomPIN: string;
+}
+```
+Example:
+```typescript
+{
+    "roomPIN": "220316"
+}
+```
+- After the server receives the `CHECK_IS_HOST` event, the server will send a `IS_HOST` event to the client:
+```typescript
+{
+    isHost: boolean;
+}
+```
+Example:
+```typescript
+{
+    "isHost": true
+}
+```
+
+##### `handleStartQuiz`
+
+- This method is used to handle the `START_QUIZ` event. When the client sends a `START_QUIZ` event to the server, the server will handle the event and send a `STARTED` event to all the clients in room.
 - The client will send the following data to the server:
 ```typescript
 {
@@ -655,9 +900,312 @@ export class SocketGateway
 }
 ```
 
-- After the server receives the `IS_HOST` event, the server will send a `IS_HOST` event to the client:
+- After the server receives the `START_QUIZ` event, the server will send a `STARTED` event to all clients in the room:
 ```typescript
 {
-    isHost: boolean;
+    isStarted: boolean;
 }
 ```
+Example:
+```typescript
+{
+    "isStarted": true
+}
+```
+
+##### `handleEndQuiz`
+
+- This method is used to handle the `END_QUIZ` event. When the host sends a `END_QUIZ` event to the server, the server will handle the event and send a `ENDED` event to all the clients in room.
+- The client will send the following data to the server:
+```typescript
+{
+    roomPIN: string;
+    participants: {
+        id: string;
+        displayName: string;
+        isHost: boolean;
+        avatar: string;
+        point: number;
+        correct: number;
+        isAnswered: boolean;
+    }[];
+}
+```
+Example : 
+```typescript
+{
+    "roomPIN": "220316",
+    "participants": [
+        {
+            "id": "cll0hnqo40001j9ookzivmcjb",
+            "displayName": "Super Shy",
+            "avatar": "https://media1.giphy.com/media/hwrvOUAwdcgwltXhiB/giphy.gif?cid=ecf05e471vq98sjw5lexjt8kct8rhch7hktggsrrmquhzwgx&ep=v1_gifs_related&rid=giphy.gif&ct=s",
+            "isHost": true,
+            "point": 0,
+            "correct": 0,
+            "isAnswered": false
+        },
+        {
+            "id": "cll0hp51e0005j9ooakpogejk",
+            "displayName": "Cùi",
+            "avatar": "https://media4.giphy.com/media/RaxcELylDIaDnbWWtl/giphy.gif?cid=ecf05e47qpagl2cg9lueva249mxoedai6tq0ov4dal00urg4&ep=v1_gifs_related&rid=giphy.gif&ct=s",
+            "isHost": false,
+            "point": 0,
+            "correct": 0,
+            "isAnswered": false
+        }
+    ]
+}
+```
+
+- After the server receives the `END_QUIZ` event, the server will send a `ENDED` event to all clients in the room:
+```typescript
+{
+    isEnded: boolean;
+    participants: {
+        id: string;
+        displayName: string;
+        isHost: boolean;
+        avatar: string;
+        point: number;
+        correct: number;
+        isAnswered: boolean;
+    }[];
+}
+```
+Example:
+```typescript
+{
+    "isEnded": true,
+    "participants": [
+        {
+            "id": "cll0hnqo40001j9ookzivmcjb",
+            "displayName": "Super Shy",
+            "avatar": "https://media1.giphy.com/media/hwrvOUAwdcgwltXhiB/giphy.gif?cid=ecf05e471vq98sjw5lexjt8kct8rhch7hktggsrrmquhzwgx&ep=v1_gifs_related&rid=giphy.gif&ct=s",
+            "isHost": true,
+            "point": 0,
+            "correct": 0,
+            "isAnswered": false
+        },
+        {
+            "id": "cll0hp51e0005j9ooakpogejk",
+            "displayName": "Cùi",
+            "avatar": "https://media4.giphy.com/media/RaxcELylDIaDnbWWtl/giphy.gif?cid=ecf05e47qpagl2cg9lueva249mxoedai6tq0ov4dal00urg4&ep=v1_gifs_related&rid=giphy.gif&ct=s",
+            "isHost": false,
+            "point": 0,
+            "correct": 0,
+            "isAnswered": false
+        }
+    ]
+}
+```
+
+##### `handleGetQuestions`
+
+- This method is used to handle the `GET_QUESTIONS_BY_QUIZ` event. When the client sends a `GET_QUESTIONS_BY_QUIZ` event to the server, the server will handle the event and send a `QUESTIONS` event to all the clients in room.
+- The client will send the following data to the server:
+```typescript
+{
+    roomPIN: string;
+}
+```
+Example:
+```typescript
+{
+    "roomPIN": "220316"
+}
+```
+
+- After the server receives the `GET_QUESTIONS_BY_QUIZ` event, the server will send a `QUESTIONS` event to all clients in the room:
+```typescript
+{
+    id: string;
+    categoryId: string;
+    title: string;
+    options: {
+        optionA: string;
+        optionB: string;
+        optionC: string;
+        optionD: string;
+    };
+    image: string;
+    type: number;
+    time: number;
+    createdAt: string;
+    updatedAt: string;
+}[]
+```
+Example:
+```typescript
+[
+    {
+        "id": "clklx5eyk000ubi014mxhiwq3",
+        "categoryId": "clk6mopdw0005j3ngsixir2g2",
+        "title": "day la cross",
+        "options": {
+            "optionA": "",
+            "optionB": "",
+            "optionC": "",
+            "optionD": ""
+        },
+        "image": "",
+        "type": 2,
+        "time": 20,
+        "createdAt": "2023-07-28T01:42:42.429Z",
+        "updatedAt": "2023-07-28T01:42:42.429Z"
+    },
+    {
+        "id": "clklx9niv000ybi01ff6qbkv4",
+        "categoryId": "clk6mopdw0005j3ngsixir2g2",
+        "title": "hec",
+        "options": {
+            "optionA": "ád",
+            "optionB": "ád",
+            "optionC": "ád",
+            "optionD": "ád"
+        },
+        "image": "",
+        "type": 1,
+        "time": 20,
+        "createdAt": "2023-07-28T01:46:00.151Z",
+        "updatedAt": "2023-07-28T01:46:00.151Z"
+    }
+]
+```
+##### `handleGetNextQuestion`
+
+- This method is used to handle the `GET_NEXT_QUESTION` event. When the client sends a `GET_NEXT_QUESTION` event to the server, the server will handle the event and send a `NEXT_QUESTION` event to all the clients in room.
+- The client will send the following data to the server:
+```typescript
+{
+    roomPIN: string;
+    questionPointer: number;
+}
+```
+Example:
+```typescript
+{
+    "roomPIN": "220316",
+    "questionPointer": 1
+}
+```
+
+- After the server receives the `GET_NEXT_QUESTION` event, the server will send a `NEXT_QUESTION` event to all clients in the room:
+```typescript
+{
+    questionPointer: number;
+}
+```
+Example:
+```typescript
+{
+    "questionPointer": 1
+}
+```
+
+##### `handlePickAnswer`
+
+- This method is used to handle the `PICK_ANSWER` event. When the client sends a `PICK_ANSWER` event to the server, the server will handle the event and send a `ANSWER_RESULT` event to the client.
+- The client will send the following data to the server:
+```typescript
+{
+    roomPIN: string;
+    answer: {
+        questionId: string;
+        writtenAnswer: string;
+        givenAnswers: {
+            answerA: boolean;
+            answerB: boolean;
+            answerC: boolean;
+            answerD: boolean;
+        };
+        isBattle: boolean;
+    };
+}
+```
+Example:
+```typescript
+{
+    "roomPIN": "220316",
+    "answer": {
+        "questionId": "clklx5eyk000ubi014mxhiwq3",
+        "writtenAnswer": "",
+        "givenAnswers": {
+            "answerA": false,
+            "answerB": false,
+            "answerC": false,
+            "answerD": false
+        }
+    },
+    "isBattle": true
+}
+```
+Example:
+```typescript
+{
+    "roomPIN": "220316",
+    "answer": {
+        "questionId": "clklx5eyk000ubi014mxhiwq3",
+        "writtenAnswer": "",
+        "givenAnswers": {
+            "answerA": false,
+            "answerB": false,
+            "answerC": false,
+            "answerD": false
+        }
+    },
+    "isBattle": true
+}
+```
+
+- After the server receives the `PICK_ANSWER` event, the server will send a `ANSWER_RESULT` event to the client:
+```typescript
+{
+    isCorrect: boolean;
+    score: number;
+    answer: boolean[];
+}
+```
+Example:
+```typescript
+{
+    "isCorrect": false,
+    "score": 0,
+    "answer": [
+        false,
+        false,
+        false,
+        false
+    ]
+}
+```
+
+##### `handleGetAnswerQuestion`
+
+- This method is used to handle the `GET_ANSWER_QUESTION` event. When the client sends a `GET_ANSWER_QUESTION` event to the server, the server will handle the event and send a `ANSWER_QUESTION` event to the client.
+- The client will send the following data to the server:
+```typescript
+{
+    roomPIN: string;
+}
+```
+Example:
+```typescript
+{
+    "questionId": "clklx5eyk000ubi014mxhiwq3"
+}
+```
+
+- After the server receives the `GET_ANSWER_QUESTION` event, the server will send a `ANSWER_QUESTION` event to the client:
+```typescript
+{
+    token: string;
+}
+```
+Example: 
+```typescript
+{
+    "token": "U2FsdGVkX1/lolit204QZEDQAbFFODsGjQ4tz8uoyPnRIEkl8Fk6WHb4YUkbKqR78Qo38BptlGc6+mXa5OcP4umlyROwDf0iNpr1E404Fxgcg9eZWvInBfZWZqDKPZ9/+37UZCBr/Wsyd0EpWL2RGQ=="
+}
+```
+##### `handleGifQuestion`
