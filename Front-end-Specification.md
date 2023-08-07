@@ -644,20 +644,20 @@ After end game, system show screen of end game, which include rank and score of 
 
 User logged in
 
-## 9.2. History screen
+## 20.2. History screen
 
 ![Library screen 1](https://i.ibb.co/smbhbm2/Screenshot-2023-08-07-095216.png)
 ![Library screen 2](https://i.ibb.co/PtT87Tr/Screenshot-2023-08-07-095255.png)
 
-## 9.3. Summary:
+## 20.3. Summary:
 
 After logged in, user can view their history, which include all quizzes that user have played
 
-## 9.4. Items description:
+## 20.4. Items description:
 
 -  Item-1: Quiz name
 
-## 9.5. Operations:
+## 20.5. Operations:
 
 -  If user wants to view their detail history, user click Item-1
 -  It will show screen of detail history of user (screen 2)
