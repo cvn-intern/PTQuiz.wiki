@@ -404,7 +404,10 @@ User logged in
 
 ## 11.2. Create question screen
 
-![Create question screen](https://lh3.googleusercontent.com/JCSeOf_H7snvN599lsqLfydx9K5JTB57u806uKOZptwv0Jj51W12skxfPdiiRe8HydGJsanvKJwDu4coKHpNt__Ql2IU4BYHm2IwXSQc4bDMjh6yC9gQcAACsDpIxBcd6cxyKT_QFQNOc78buG1gOrE)
+![Create question screen](https://lh3.googleusercontent.com/wlJoEM469eJAJgpnLVKrRsIfTDjzdzrYoH0xZH6kd7YXyINAnAGcItLX9RKkZNvtm7eAQeBoyp64TomunFxD4Fg9GwHKR7Tjqw0v4IDNtvHy_veM_alFrezNT-lU6dV7LDUtVeHesBoyqZLOXhGgu9o)
+![Type of question](https://lh3.googleusercontent.com/gamxVax9urG_VN4l8lgfCAM-3uY2NxwqQketIIvDx_vl3xEH23PW7ybVa7wUZyY5JfN-IuLVw07xBrpvPXsz4VM4p-zuGVPxuclxsxp9Njr85V3wWIuKJXHaKQKbteyesXk3TGh8fZ0Az3bz7l5k2KE)
+![Time of question](https://lh3.googleusercontent.com/kddxPyTdT884xFRBKVKNWMWM7qYdDgm6ipwnscse1P7T_E7ICEY8WlgIEqKxF7q2ac3s85ZEgzUH4whkq4g9Zof6osX8F0UsqXKPDFWxHUMmzTytrK5NQVzU9UVFp2KURONTJIQRX6WqaVIvr47D1Zw?alr=yes)
+![Category of question](https://lh3.googleusercontent.com/ojFofvdXwPVMBYy3Doaz1xuRU4tFBwUEttecFtYJvOF7mGRtBy2XFQKZv_44Ho8wTYqUKSWv_Mk6G8GSa4j-k2ZHJ-rYycbYlqpIDJSkR4WWu-x9MFknUOWh4iTm2rpjX3NiRb6xOzqP0akV6ImU6AQ)
 
 ## 11.3. Summary:
 
@@ -412,28 +415,41 @@ User wants to create new questions for Quizzes
 
 ## 11.4. Items description:
 
--  Item-1: Change infor quizzes button
+-  Item-1: Update infor quizzes button
 -  Item-2: Change type question button
--  Item-3: Exit button
--  Item-4: Save all button
--  Item-5: Question input field
--  Item-6: Insert media for question field
--  Item-7: Answers input filed
--  Item-8: Add new question button
--  Item-9: Delete question
+-  Item-3: Change time question button
+-  Item-4: Change category question button
+-  Item-5: Exit button
+-  Item-6: Save button
+-  Item-7: Delete question button
+-  Item-8: Edit question button
+-  Item-9: Upload image for question
+-  Item-10: Input title of question
+-  Item-11: Input hint of question
+-  Item-12: Input options of question
+-  Item-13: Choose true answer for question
+-  Item-14: Type of question dropdown
+-  Item-15: Time of question dropdown
+-  Item-16: Category of question dropdown
 
 ## 11.5. Operations:
 
 -  The item-1 enables user to update the information of the existing quizzes.
--  Clicking the item-2 allows users to modify the type of the question.
--  The item-3 allows user to exit the quiz.
--  The item-4 button commits any changes made, ensuring user’s updates are securely stored.
--  The item-5 is where user can enter or modify the text of a question.
--  The item-6 allows user to incorporate additional multimedia elements or audio content to the question.
--  The item-7 is designed for entering or editing the options for a question.
--  Clicking the item-6 button creates a new blank question field for user to fill in.
--  The item-8 allows user create new question.
--  The item-9 allows user delete the question is chosen.
+-  Clicking the item-2 allows users to modify the type of the question, the item-14 will appear.
+-  Clicking the item-3 allows users to modify the time of the question, the item-15 will appear.
+-  Clicking the item-4 allows users to modify the category of the question, the item-16 will appear.
+-  The item-5 allows user to exit the quiz.
+-  Clicking the item-6 triggers the saving process, allowing the user to save the changes made to the question.
+-  The item-7 permits users to delete the selected question from the quiz.
+-  Clicking the item-8 lets users edit the content of the selected question.
+-  Using item-9, users can upload an image to be associated with the question, enhancing the visual aspect of the quiz.
+-  The item-10 is used to input or edit the title of the question, providing a clear description of what the question entails.
+-  Item-11 enables users to input or edit a hint for the question, which can provide additional context or assistance to quiz takers.
+-  Item-12 is utilized to input or edit the options for the question, allowing users to customize the answer choices available to quiz takers.
+-  Item-13 involves selecting the correct answer among the provided options for the question.
+-  The item-14 provides a dropdown menu to select the type of question.
+-  The item-15 offers a dropdown menu to set or modify the time allocated for answering the questions.
+-  The item-16 presents a dropdown menu to set or change the category of the question.
 
 ---
 
