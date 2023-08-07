@@ -299,11 +299,11 @@ User wants to view public Quizzes of other user
 
 ## 8.5. Operations:
 
-- Item-1 (Filter): This option allows the user to apply specific filters to refine the list of public quizzes they want to view. Filters might include categories
-- Item-2 (Add Quiz): Users can click this button to create and add their own quiz to the collection of public quizzes
-- Item-3 (Card Quiz): Each quiz is represented by a card that provides a summary of the quiz's title, category, and perhaps a brief description. Users can scroll through these cards to browse the available quizzes.
-- Item-4 (Play Button): Clicking on the play button of a specific quiz card starts the quiz for the user.
-- Item-5 (Info of Quiz Button): This button, when clicked, provides additional information about the selected quiz. It might include details such as the quiz creator's username, number of questions.
+-  Item-1 (Filter): This option allows the user to apply specific filters to refine the list of public quizzes they want to view. Filters might include categories
+-  Item-2 (Add Quiz): Users can click this button to create and add their own quiz to the collection of public quizzes
+-  Item-3 (Card Quiz): Each quiz is represented by a card that provides a summary of the quiz's title, category, and perhaps a brief description. Users can scroll through these cards to browse the available quizzes.
+-  Item-4 (Play Button): Clicking on the play button of a specific quiz card starts the quiz for the user.
+-  Item-5 (Info of Quiz Button): This button, when clicked, provides additional information about the selected quiz. It might include details such as the quiz creator's username, number of questions.
 
 ---
 
@@ -334,14 +334,16 @@ User wants to view their library which have quizzes
 -  Item-8: Type of sort dropdown
 
 ## 9.5. Operations:
+
 -  If user wants to create quiz, click item-1:
    -  System show screen of Create quiz
 -  If user wants to sort quiz by increase or decrease date, title a-z, z-a, click item-2
    -  System show item-8, user can select type of sort
--  Users can click item-4 to edit the content and details of a specific quiz they have created. 
+-  Users can click item-4 to edit the content and details of a specific quiz they have created.
 -  If users decide to remove a quiz they have created, they can click item-5. Confirming the deletion would remove the quiz from their collection.
 -  Clicking item-6 allows users to initiate a quiz battle, where they might compete against friends or other users in real-time quiz answering.
 -  Users can click item-7 to start a quiz room, where multiple participants can join and answer questions in a collaborative or competitive setting.
+
 ---
 
 # 10. Info quizzes
@@ -372,7 +374,6 @@ When user create a quiz, they can get quiz info or edit it.
 -  Item-8: Save button
 -  Item-9: Level quiz dropdown
 -  Item-10: Category dropdown
-
 
 ## 10.5. Operations:
 
@@ -497,15 +498,15 @@ After user host game, system show screen of waiting game, which include other pl
 
 ---
 
-# 14. Playing game (user)
+# 14. Playing game (single)
 
 ## 14.1. Term:
 
 User logged in
 
-## 14.2. Playing game (user) screen
+## 14.2. Playing game (single) screen
 
-![ Playing game (user) screen](https://lh6.googleusercontent.com/361Td60g5CN7L2sFoI4MshbpCDd4qhw3lBB69yA8qY6W0WICfDy_JJRs1WNl0tv_bus6WtwTOne6V7US0MdvOQ5lIgTdkUNjxXCEf_st5pPi46mfH5QgvAB2wJDP-W-xA9ZI6I-1echsTVqaUffmdKI)
+![ Playing game (single) screen](https://cdn.discordapp.com/attachments/595169001533997066/1138144184717553804/single.png)
 
 ## 14.3. Summary:
 
@@ -514,16 +515,18 @@ User joined game of another and play game
 ## 14.4. Items description:
 
 -  Item-1: Timespan countdown.
--  Item-2: Process quiz (number of question alreadly done, number of question remaining)
--  Item-3: Question data text field
--  Item-4: Answers data field
+-  Item-2: The Quiz
+-  Item-3: The settings and information of the quiz
+-  Item-4: The Image Field
+-  Item-5: The Answer Field
 
 ## 14.5. Operations:
 
 -  The item-1 shows the remaining time you have left to complete the quiz.
--  The item-2 display informs you of the number of questions you've already completed and the number of questions remaining in the current quiz.
--  The item-3 displays the current question you need to answer.
--  The item-4 shows the answer options for the current question.
+-  The item-2 displays the current question you need to answer.
+-  The item-3 display informs you of the number of questions you've already completed, the number of questions remaining in the current quiz. The Hint and the type of questions
+-  The item-4 shows the image of the questions if that question have image
+-  The item-5 shows the answer options for the current question.
 
 ---
 
@@ -535,7 +538,7 @@ User logged in
 
 ## 15.2. Playing game (host) screen
 
-![Playing game (host) screen](https://lh6.googleusercontent.com/P_ReZ-D-XtEHMqdZdBwOGuzjwq-EQ9EilbCsStEHSVC1PdC3bZAQXqWwt4vAhGQkJtEP2WHm1eAuHxbSDMfRw-_iDPCpCvTxctZ_tZk2RkpzFSQTMxRu0BLPxRbBXC2qMFPFAXXdJm1h7RPrOSARVuE)
+![Playing game (host) screen](https://cdn.discordapp.com/attachments/595169001533997066/1138147335575187538/Untitled.png)
 
 ## 15.3. Summary:
 
@@ -543,16 +546,23 @@ User host game and manage the game
 
 ## 15.4. Items description:
 
--  Item-1: Process quiz (number of question alreadly done, number of question remaining)
--  Item-2: Timespan countdown
--  Item-3: Question data text field
+-  Item-1: Timespan countdown
+-  Item-2: Question data text field
+-  Item-3: The settings and information of the quiz
 -  Item-4: Answers data field
--  Item-5: End game button
--  Item-6: Next question button
+-  Item-5: Next game button
+-  Item-6: View scoreboard button
+-  Item-7: Players Answered Information
 
 ## 15.5. Operations:
 
----
+-  The item-1 shows the remaining time you have left to complete the quiz.
+-  The item-2 displays the current question you need to answer.
+-  The item-3 display informs you of the number of questions you've already completed, the number of questions remaining in the current quiz. The Hint and the type of questions
+-  The item-4 shows the answer options for the current question.
+-  The item-5 show next question button for host to move to the next question
+-  The item-6 show view scoreboard button for host to see the scoreboard of the player
+-  The item-7 show players answered information for host to check if how many players is answered.
 
 # 16. End game (participant)
 
@@ -649,6 +659,7 @@ After end game, system show screen of end game, which include rank and score of 
 -  If user wants to exit screen of end game, click item-1, system will go out to Home page
 
 ---
+
 # 20. History
 
 ## 20.1. Term:
