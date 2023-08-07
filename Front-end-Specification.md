@@ -17,6 +17,7 @@
 -  [17. End game( participant )](#17-end-game-participant-)
 -  [18. End game( Play Quizzes user )](#18-end-game-play-quizzes-user-)
 -  [19. End game( Host user)](#19-end-game-host-user)
+-  [20. History](#20-history)
 
 # 1. Login
 
