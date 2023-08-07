@@ -26,6 +26,8 @@
 - [26. Create a quiz](#26-create-a-quiz)
 - [27. Update a quiz](#27-update-a-quiz)
 - [28. Delete a quiz](#28-delete-a-quiz)
+- [29. Lastest history of all quizzes](#29-lastest-history-of-all-quizzes)
+- [30. Detail history of a quiz](#30-detail-history-of-a-quiz)
 
 
 ## API Specification <!-- omit in toc -->
@@ -1602,3 +1604,113 @@ Response codes:
 | 400         | Quiz ID not found           | Quiz ID not found |
 | 400        | Quiz not found           | Quiz not found in database |
 |400| Not allow to delete question of other user| Not allow to delete question of other user|
+### 29. Lastest history of all quizzes
+
+```
+GET /api/play-game/all-history
+```
+
+Description: Get Lastest history of user 
+
+Headers : 
+```
+Authorization: Bearer token
+```
+
+Request body: None
+
+Request body constraints: None
+
+Optional query parameters: None
+
+Response body:
+
+```
+{
+    "statusCode": 200,
+    "message": "Get history successfully",
+    "data": [
+        {
+            "quiz": {
+                "id": "clkt3g88a0001j25wex01fneb",
+                "title": "Test GIF Game",
+                "passingPoint": 10,
+                "difficultyLevel": 0,
+                "durationMins": 765,
+                "category": {
+                    "name": "English"
+                },
+                "description": "",
+                "image": "https://w7.pngwing.com/pngs/208/686/png-transparent-trivia-quiz-2018-commonwealth-games-entertainment-make-thumbnail.png",
+                "numberQuestions": 10
+            },
+            "startedAt": "2023-08-05T06:44:36.359Z",
+            "completedAt": null,
+            "point": 0,
+            "correct": 0
+        },
+    ]
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Get user history successfully | Get user history successfully |
+| 401         | Unauthorized                | Access token is expired    |
+| 401         | Unauthorized                | Invalid token is sent           |
+### 30. Detail history of a quiz
+
+```
+GET /api/play-game/detail-history
+```
+
+Description: Get history of a quiz
+
+Headers : 
+```
+Authorization: Bearer token
+```
+
+Request body: None
+
+Request body constraints: None
+
+Query parameters: 
+```
+{
+    quizId : clkt3g88a0001j25wex01fneb
+}
+```
+
+Response body:
+
+```
+{
+    "statusCode": 200,
+    "message": "Get detail history successfully",
+    "data": [
+        {
+            "startedAt": "2023-08-05T06:44:36.359Z",
+            "completedAt": null,
+            "point": 0,
+            "correct": 0
+        },
+        {
+            "startedAt": "2023-08-05T06:44:02.542Z",
+            "completedAt": null,
+            "point": 0,
+            "correct": 0
+        },
+    ]
+}
+```
+
+Response codes:
+
+| Status Code | Message                     | Description                |
+| ----------- | --------------------------- | -------------------------- |
+| 200         | Get detail history successfully | Get detail history successfully |
+| 401         | Unauthorized                | Access token is expired    |
+| 401         | Unauthorized                | Invalid token is sent           |
