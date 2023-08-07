@@ -636,7 +636,13 @@ Authorization: Bearer token
 ```
 Description: Get all quizzes of user
 
-Optional query parameters: None
+Optional query parameters:
+```
+{
+    "page": number,
+    "sortBy": number
+}
+```
 
 Response body :
 ```
@@ -818,8 +824,11 @@ Request body: None
 Optional query parameters: 
 ```
 {
-    category: Math
+    "category": Math,
+    "page": number,
+    "sortBy": number
 }
+
 ```
 
 Response body :
