@@ -453,7 +453,7 @@ User logged in
 
 ## 12.2. Waiting ( Participant ) screen
 
-![Waiting ( Participant ) screen](https://lh3.googleusercontent.com/hxZO7GuNFH5wO0LbokX1zIqeL9xMOdePa1bau2EieVccRBTvSS1XF62ymseWYs-udh7jUYaKGxUjkQlQBjM6a0RpXP5r2Ex4VrwqWNK6PyLmU-RzBG7DlAC8_4w8xJAhanSIZ6izHgiDo46mU--5hfU=s360)
+![Waiting ( Participant ) screen](https://lh3.googleusercontent.com/6nTl3zESEv0emg5fzNQsJEB72gm-qw_-X6Slo7sekl7zx6gTIKsT8-qOzvDQda5WSueuadEC0VZROuinP2P0DWLfofQTY4s-VLg9Zuj4jKdfBwWghNhXk6VBQlWiWAE7gSIHavV6eK77zcsR9lbEALE)
 
 ## 12.3. Summary:
 
@@ -473,7 +473,7 @@ User logged in and host game
 
 ## 13.2. Waiting ( Host user ) screen
 
-![Waiting ( Host user ) screen](https://lh6.googleusercontent.com/LZ7CXolqkS24BBxPTQYl1WbKOUUvXcdPkmeSNQ9nSAurrnvMe7oSyJPXXpd8HwvGl34oIW9c73OpMDf8W2CbdTzElK1mWt92ztkYLtxsXOuAefCEcSvxHlNiT3_Ewppe1pPcpcYIqwS1AUL-24gqCcA=s360)
+![Waiting ( Host user ) screen](https://lh5.googleusercontent.com/XBo1tp0iCOEcuAZMIe7_dIzNNytDnEWOOZm0DzEuD7lZMgJZuvKnG-tCZNyNAhmFJveWd1apsgpdn0RSYT8E2cmijEfaxEAa0kezaqTX78govech07l4RWWI8pUXjCV_iYgK44mGlhaDijxpMjOJ2Yk)
 ![Waiting ( Host user ) screen](https://lh5.googleusercontent.com/Y8O4RieFwsfYWkGn-qKgYwmjlMuvMHHR07SwouKgCAkdUsPOOlmERX_HgOFgcop2oG9sGyhiBG2SzFqz-Vs_I__jskSVU__uJ8gv-dK3Ew-nOgCxhvxgjVycW4vvN4wKkBsjEO1BfgzYNajey6pSROo=s360)
 ![Waiting ( Host user ) screen](https://lh6.googleusercontent.com/69RWjF82cOKA4n2IdiTi7kIf1NSlWDIpJOOPne52N7i_vxM-CfLIlZmUdctC-fFL7c3O_aV3tcRbXE2f2TgdL1Sac1zBD65A_8sMBOTemvIOIz-EAbrIN_XE2KeUEdD-ePv_wrFrHeUrJcEgRQZaf18=s360)
 
