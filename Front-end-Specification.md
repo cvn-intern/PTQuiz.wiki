@@ -283,8 +283,7 @@ User logged in
 
 ## 8.2. Discovery screen
 
-![Discovery screen 1](https://lh5.googleusercontent.com/2xsSL2JwNvartqFnqkSQqhiRFzz0Z9qIZnyMNmQca9LaBDoAgSNiI4Vvif6N9-hf4mGT1gQVqZAriq3za9RE2oRGLUtugwWrHlYBiugJqnCd-nHvS6stZsh6S8ZQJJRxd5mWXwPsTkUm8IQ48rOybbM)
-![Discovery screen 2](https://lh6.googleusercontent.com/DJTLBPgKQYL9AlnqAaRY3WdPRj3cLgCwscNE3TF3NeeDjGDb5jtHumhpKH34LixYBELhWFZQpx-ajqt-1WUS2IizvmiRAdrJgrPdrC6nnG0KhjFP9pvQH1eq1KWuGCPvPY8U1Y2sWHCkhUS7lDh0N6E)
+![Discovery screen ](https://lh5.googleusercontent.com/AMRO_WsRzgKB9lhdLUfSueS3Ebd2H5iwukEXJ-vaFdN-hwK1YQ5C5ya9MCnh44AOfphnoyNe5jVlAx8487YBAuYAltyYcPfH49vxjmBwLXNKX8IT7wxr-Xh4N5K1UfkeJzeZmPh0UyqLtCnXcbOqQV8?alr=yes)
 
 ## 8.3. Summary:
 
@@ -292,27 +291,19 @@ User wants to view public Quizzes of other user
 
 ## 8.4. Items description:
 
--  Item-1: Search
--  Item-2: Filter
--  Item-3: Quizzes
+-  Item-1: Filter
+-  Item-2: Add quiz
+-  Item-3: Card quiz
 -  Item-4: Play button
--  Item-5: Add to my library button
--  Item-6: Categories of Filter
+-  Item-5: Infor of quiz button
 
 ## 8.5. Operations:
 
--  If user wants to search Quizzes:
-   -  User click Item-1
-   -  User input name of Quizzes into Item-1
-   -  System show Quizzes have name match input name entered
--  If user wants to filer Quizzes by category, click item-2:
-   -  Item-2 will drop down and show categories
-   -  User selects category to filter in Item-6
-   -  System show Quizzes which match filter
--  If user wants to play quizz alone, click item-4:
-   -  System show screen of Play Quizzes
--  If user wants to add this Quizzes into their Library, click item-5:
-   -  System will add Quizzes into their library
+- Item-1 (Filter): This option allows the user to apply specific filters to refine the list of public quizzes they want to view. Filters might include categories
+- Item-2 (Add Quiz): Users can click this button to create and add their own quiz to the collection of public quizzes
+- Item-3 (Card Quiz): Each quiz is represented by a card that provides a summary of the quiz's title, category, and perhaps a brief description. Users can scroll through these cards to browse the available quizzes.
+- Item-4 (Play Button): Clicking on the play button of a specific quiz card starts the quiz for the user.
+- Item-5 (Info of Quiz Button): This button, when clicked, provides additional information about the selected quiz. It might include details such as the quiz creator's username, number of questions.
 
 ---
 
