@@ -316,16 +316,16 @@ User wants to view public Quizzes of other user
 
 ---
 
-# 9. Library
+# 9. My quizzes
 
 ## 9.1. Term:
 
 User logged in
 
-## 9.2. Library screen
+## 9.2. My quizzes screen
 
-![Library screen 1](https://lh3.googleusercontent.com/AJKEnvCjv-3eK7Jv7mrF6bvPBYKmTm2d7FUkTpWukYPHy9XjkoC3fh0TVoqEO5gfwQ50xFNuTODhufaotUItpvs0lP9IQ_R-5CELZhzlqR3xo385GD_v3wz8xvIG8Z1wGpMmdXQNuMi0rM87tFw167I)
-![Library screen 2](https://i.ibb.co/5TZJNKF/Capture.png)
+![My quizzes screen ](https://lh6.googleusercontent.com/bsBZXl99K3Rvk9NfYAo2vY2ZC89m3IzYsI_vx7qthgeZl0DpG-8hs8qurusedG9T2Yd_eB3Vl-8Q14A3OboWGpDWi_MMrNAMkWQhhX9Heuei5OGWKEX-GWSuUnD2NAQgHmcOPo-arMaAwN6MmGYeArA)
+![Sort](https://lh4.googleusercontent.com/PmVYKVcDH_Reiss4Ki8z-7StK11FpHHHDdX6QEI8pbPULs4TDQaSAegq0R7td-9-UdetWKFbV4CxkhzTmzgF4ITDcrU8pUpsNgfJhfu1A3EIiEid7l2D3AxqDNCqm8k_xjSSWapzjM6AxmJiV9PlOAg)
 
 ## 9.3. Summary:
 
@@ -333,25 +333,24 @@ User wants to view their library which have quizzes
 
 ## 9.4. Items description:
 
--  Item-1: Library
--  Item-2: Create Quizzes
+-  Item-1: Add quiz button
+-  Item-2: Sort quiz button
 -  Item-3: Quizzes
--  Item-4: Edit Quizzes
--  Item-5: Start Quizzes
--  Item-6: Pagination
+-  Item-4: Edit Quiz
+-  Item-5: Delete quiz
+-  Item-6: Start battle button
+-  Item-7: Start room button
+-  Item-8: Type of sort dropdown
 
 ## 9.5. Operations:
-
--  If user wants to view their library, user click Item-1
-   -  if their library have not Quizzes, screen is screen 1
-   -  if their library have not Quizzes, screen is screen 2
--  If user wants to create questions for Quizzes, click item-2:
-   -  System show screen of Create questions
--  If user wants to edit infor and questions in Quizzes, user clicks item-3:
-   -  System show screen of Edit questions
--  If user want to start Host game in Quizzes, user clicks item-4:
-   -  System show screen of Host game
-
+-  If user wants to create quiz, click item-1:
+   -  System show screen of Create quiz
+-  If user wants to sort quiz by increase or decrease date, title a-z, z-a, click item-2
+   -  System show item-8, user can select type of sort
+-  Users can click item-4 to edit the content and details of a specific quiz they have created. 
+-  If users decide to remove a quiz they have created, they can click item-5. Confirming the deletion would remove the quiz from their collection.
+-  Clicking item-6 allows users to initiate a quiz battle, where they might compete against friends or other users in real-time quiz answering.
+-  Users can click item-7 to start a quiz room, where multiple participants can join and answer questions in a collaborative or competitive setting.
 ---
 
 # 10. Info quizzes
