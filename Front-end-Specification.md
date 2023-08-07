@@ -543,13 +543,13 @@ User host game and manage the game
 
 ---
 
-# 16. End game( participant )
+# 16. End game (participant)
 
 ## 16.1. Term:
 
 User logged in and join game of another
 
-## 16.2. End game( participant ) screen
+## 16.2. End game (participant) screen
 
 ![End game( participant ) screen](https://lh4.googleusercontent.com/juijlr3-dxzofnn01RDCN-TF4Lb51WXOgJf5pWI-bmxvRHFgC28onid2BnRg_gKBNkM13M6WIuLKdZ6YQbFSCkE6p23u4YdvP5Y97mxX0-CMUpCSiwJIQv2LSEwMXNMqoOBv1TnJ6Q784iWtDJdrflM)
 
@@ -567,13 +567,13 @@ After end game, system will show screen include rank and score of user
 
 ---
 
-# 17. End game( participant )
+# 17. End game (participant)
 
 ## 17.1. Term:
 
 User logged in and join game of another
 
-## 17.2. End game( participant ) screen
+## 17.2. End game (participant) screen
 
 ![End game( participant ) screen](https://lh4.googleusercontent.com/juijlr3-dxzofnn01RDCN-TF4Lb51WXOgJf5pWI-bmxvRHFgC28onid2BnRg_gKBNkM13M6WIuLKdZ6YQbFSCkE6p23u4YdvP5Y97mxX0-CMUpCSiwJIQv2LSEwMXNMqoOBv1TnJ6Q784iWtDJdrflM)
 
@@ -591,15 +591,15 @@ After end game, system will show screen include rank and score of user
 
 ---
 
-# 18. End game( Play Quizzes user )
+# 18. End game (Play Quizzes user)
 
 ## 18.1. Term:
 
 User logged in and play Quizzes
 
-## 18.2. End game( Play Quizzes user )
+## 18.2. End game (Play Quizzes user)
 
-![End game( Play Quizzes user )](https://lh3.googleusercontent.com/bY80EQpCsdlrS7dVZG3Gt58-B67KvD5DKz65ok2L8e0YeklFfdKkJUcNsNq80uEf8GF_bgyS4O4Fb2gStnLfz-h8qGQYgfeSMHLJpADyHyVtFpucrzKqB-XSFGCcamiyDEkRavyXpTpZn3yC8Z_vWPw)
+![End game (Play Quizzes user)](https://lh3.googleusercontent.com/bY80EQpCsdlrS7dVZG3Gt58-B67KvD5DKz65ok2L8e0YeklFfdKkJUcNsNq80uEf8GF_bgyS4O4Fb2gStnLfz-h8qGQYgfeSMHLJpADyHyVtFpucrzKqB-XSFGCcamiyDEkRavyXpTpZn3yC8Z_vWPw)
 
 ## 18.3. Summary:
 
@@ -615,15 +615,15 @@ After end game, system will show screen including percentage completed, total nu
 
 ---
 
-# 19. End game( Host user)
+# 19. End game (Host user)
 
 ## 19.1. Term:
 
 User logged in
 
-## 19.2. End game( Host user) screen
+## 19.2. End game (Host user) screen
 
-![End game( Host user) screen](https://lh6.googleusercontent.com/22E5TfzSorYs3TBAX_DXEOROGyJb_L6axpEQU-D2QUrYCEi-MSYwLx_I9zbKQQc5cWQzUqH4fDvzRHDRy7Y6MzM1zWQuWdSkmKWU1AVv8BFjhhY-2sx1M7SfxBduLXWUIzUWphKZXkkdgLalJBQ1-WE)
+![End game (Host user) screen](https://lh6.googleusercontent.com/22E5TfzSorYs3TBAX_DXEOROGyJb_L6axpEQU-D2QUrYCEi-MSYwLx_I9zbKQQc5cWQzUqH4fDvzRHDRy7Y6MzM1zWQuWdSkmKWU1AVv8BFjhhY-2sx1M7SfxBduLXWUIzUWphKZXkkdgLalJBQ1-WE)
 
 ## 19.3. Summary:
 
@@ -636,5 +636,30 @@ After end game, system show screen of end game, which include rank and score of 
 ## 19.5. Operations:
 
 -  If user wants to exit screen of end game, click item-1, system will go out to Home page
+
+---
+# 20. History
+
+## 20.1. Term:
+
+User logged in
+
+## 9.2. History screen
+
+![Library screen 1](https://i.ibb.co/smbhbm2/Screenshot-2023-08-07-095216.png)
+![Library screen 2](https://i.ibb.co/PtT87Tr/Screenshot-2023-08-07-095255.png)
+
+## 9.3. Summary:
+
+After logged in, user can view their history, which include all quizzes that user have played
+
+## 9.4. Items description:
+
+-  Item-1: Quiz name
+
+## 9.5. Operations:
+
+-  If user wants to view their detail history, user click Item-1
+-  It will show screen of detail history of user (screen 2)
 
 ---
